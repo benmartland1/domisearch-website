@@ -77,7 +77,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
                 <h1>
                   <span className="ds-hero-word" style={{ "--d": "120ms" } as CSSProperties}>Be</span>{" "}
                   <span className="ds-hero-word" style={{ "--d": "200ms" } as CSSProperties}>the</span>{" "}
-                  <span className="ds-hero-word" style={{ "--d": "280ms" } as CSSProperties}>firm</span>{" "}
+                  <span className="ds-hero-word" style={{ "--d": "280ms" } as CSSProperties}>company</span>{" "}
                   <br />
                   <span className="ds-hero-word" style={{ "--d": "400ms" } as CSSProperties}>AI</span>{" "}
                   <span className="ds-hero-logos" aria-hidden="true">
