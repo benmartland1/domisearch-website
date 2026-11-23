@@ -1067,3 +1067,45 @@
 .ds-site .ds-result-article .ds-result-stats strong{font-size:clamp(40px,4.4vw,54px);white-space:nowrap;margin-bottom:10px}
 @media(min-width:900px){.ds-site .ds-result-article .ds-result-stats,.ds-site .ds-result-article .ds-result-stats+.ds-result-caption-quiet{width:840px;margin-left:calc(50% - 420px)}}
 @media(max-width:700px){.ds-site .ds-result-proof{padding:22px}}
+
+/* ---- Forest bands (2026-11-23) ----
+   Results, the 90-day plan and reviews sit on full-width forest green so the
+   page alternates light and dark instead of running cream until the form. */
+.ds-site .ds-band-dark,.ds-site.ds-home .ds-band-dark{background:var(--ds-forest);color:var(--ds-paper);border-top:0}
+.ds-site .ds-band-dark.ds-wrap{max-width:none;padding-left:max(5%,calc(50% - 630px));padding-right:max(5%,calc(50% - 630px))}
+@media(max-width:700px){.ds-site .ds-band-dark.ds-wrap{padding-left:6%;padding-right:6%}}
+.ds-site.ds-home .ds-journey{padding-top:84px;padding-bottom:84px}
+@media(max-width:700px){.ds-site.ds-home .ds-journey{padding-top:56px;padding-bottom:56px}}
+.ds-site.ds-home .ds-page .ds-band-dark h2,.ds-site.ds-home .ds-page .ds-band-dark h3{color:var(--ds-paper)}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-eyebrow{color:var(--ds-green)}
+.ds-site.ds-home .ds-page .ds-band-dark p,.ds-site.ds-home .ds-page .ds-band-dark .ds-lead{color:#d1e3d7}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-text-link{color:var(--ds-paper)}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-underlined{box-shadow:inset 0 -.17em 0 var(--ds-green)}
+/* results card */
+.ds-site.ds-home .ds-band-dark .ds-result.ds-result--home{background:#0d3124;border-color:#2c5a48}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-result :is(h1,h3).ds-result-headline{color:var(--ds-paper)}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-result-sector{color:var(--ds-green)}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-result-summary{color:#d1e3d7}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-result-source{color:#a9c2b4}
+.ds-site.ds-home .ds-band-dark .ds-result-foot{border-top-color:#2c5a48}
+.ds-site.ds-home .ds-band-dark .ds-result .ds-button{background:var(--ds-green);border-color:var(--ds-green);color:var(--ds-ink)}
+.ds-site.ds-home .ds-band-dark .ds-result .ds-button:hover{background:#25e5aa}
+.ds-site.ds-home .ds-band-dark .ds-result .ds-button:focus-visible{outline-color:var(--ds-green)}
+/* 90-day plan */
+.ds-site.ds-home .ds-band-dark .ds-timeline,.ds-site.ds-home .ds-band-dark .ds-plan-bottom{border-color:#3d6656}
+.ds-site.ds-home .ds-band-dark .ds-month::before{background:var(--ds-green)}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-month p{color:#d1e3d7}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-plan-bottom p{color:#a9c2b4}
+/* reviews */
+.ds-site.ds-home .ds-band-dark .ds-review-source{color:var(--ds-paper)}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-review-source span{color:#a9c2b4}
+.ds-site.ds-home .ds-band-dark .ds-review-card{border-top-color:#3d6656}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-review-card blockquote,.ds-site.ds-home .ds-page .ds-band-dark .ds-review-card blockquote p{color:#e2ebe5}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-person strong{color:var(--ds-paper)}
+.ds-site.ds-home .ds-page .ds-band-dark .ds-person small,.ds-site.ds-home .ds-page .ds-band-dark .ds-review-link,.ds-site.ds-home .ds-page .ds-band-dark .ds-reviews-status{color:#a9c2b4}
+.ds-site.ds-home .ds-band-dark .ds-initials{background:#2c5a48;color:var(--ds-paper)}
+.ds-site.ds-home .ds-band-dark .ds-review-stars>span{background:var(--ds-green);color:var(--ds-ink)}
+.ds-site.ds-home .ds-band-dark .ds-reviews-controls{border-top-color:#3d6656}
+.ds-site.ds-home .ds-band-dark .ds-reviews-controls button{background:transparent;border-color:#4f7a68;color:var(--ds-paper)}
+.ds-site.ds-home .ds-band-dark .ds-reviews-controls button:hover{border-color:var(--ds-paper)}
+.ds-site.ds-home .ds-band-dark .ds-reviews-controls button:focus-visible{outline-color:var(--ds-green)}

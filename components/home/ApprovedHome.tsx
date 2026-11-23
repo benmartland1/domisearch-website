@@ -176,7 +176,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
         </section>
 
         {/* ===== Real results from AI search (content/results.ts) ===== */}
-        <section id="results" className="ds-section ds-wrap" aria-labelledby="results-heading">
+        <section id="results" className="ds-section ds-wrap ds-band-dark" aria-labelledby="results-heading">
           <div className="ds-results">
             <div className="ds-results-intro">
               <span className="ds-eyebrow">The evidence</span>
@@ -418,7 +418,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
         </section>
 
         {/* ===== First 90 days ===== */}
-        <section className="ds-plan ds-wrap" id="programme">
+        <section className="ds-plan ds-wrap ds-band-dark" id="programme">
           <div className="ds-plan-header">
             <div>
               <span className="ds-eyebrow">The programme</span>
@@ -538,7 +538,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
         </section>
 
         {/* ===== Reviews: every Trustpilot review, in full ===== */}
-        <section id="reviews" className="ds-reviews ds-section ds-wrap" aria-labelledby="reviews-heading">
+        <section id="reviews" className="ds-reviews ds-section ds-wrap ds-band-dark" aria-labelledby="reviews-heading">
           <div className="ds-voices-header">
             <div>
               <span className="ds-eyebrow">In our clients’ words</span>
