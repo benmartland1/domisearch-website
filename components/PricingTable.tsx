@@ -93,7 +93,7 @@ export function PricingTable() {
             <div
               className={`relative flex h-full flex-col rounded-[1.5rem] border p-8 transition-colors ${
                 o.highlight
-                  ? "border-[color:var(--color-forest)]/40 bg-[color:color-mix(in_oklab,var(--color-domigreen)_6%,transparent)]"
+                  ? "border-[color:var(--color-domigreen)] bg-[#eefbf5] shadow-[0_0_0_1px_var(--color-domigreen)]"
                   : "border-[color:var(--color-line)] bg-white hover:border-[color:var(--color-ink)]"
               }`}
             >

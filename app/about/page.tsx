@@ -236,16 +236,16 @@ export default function AboutPage() {
         </ScrollReveal>
       </section>
 
-      <section className="relative mx-auto mt-32 max-w-7xl px-6 lg:px-10">
-        <div className="grid gap-10 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
+      <section className="relative mt-32 bg-[color:var(--color-forest)] py-20 sm:py-24">
+        <div className="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-[1fr_1.3fr] lg:gap-16 lg:px-10">
           <ScrollReveal>
-            <div className="eyebrow">The thesis</div>
-            <h2 className="display mt-4 text-balance text-4xl sm:text-5xl lg:text-[3.1rem]">
+            <div className="eyebrow !text-[color:var(--color-domigreen)]">The thesis</div>
+            <h2 className="display mt-4 text-balance text-4xl !text-[color:var(--color-paper)] sm:text-5xl lg:text-[3.1rem]">
               Reverse engineer the answer.
             </h2>
           </ScrollReveal>
           <ScrollReveal delay={120}>
-            <div className="space-y-5 text-[color:var(--color-muted)]">
+            <div className="space-y-5 text-[#d1e3d7]">
               <p>
                 A growing share of buyers now research a service business by asking an AI tool
                 before they visit a website or make a call. The answer they get back is their
@@ -258,7 +258,7 @@ export default function AboutPage() {
                 changes, content and credibility work most likely to move it, and we keep
                 measuring to see whether it did.
               </p>
-              <p className="text-[color:var(--color-ink)]">
+              <p className="text-[color:var(--color-paper)]">
                 Evidence in, work out, measured against the same questions every day.
               </p>
             </div>

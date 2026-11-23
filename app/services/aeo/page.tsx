@@ -324,7 +324,7 @@ export default async function AEOPage() {
         </section>
 
         {/* ===== The programme ===== */}
-        <section className="ds-plan ds-wrap" id="programme">
+        <section className="ds-plan ds-wrap ds-band-dark" id="programme">
           <div className="ds-plan-header">
             <div>
               <span className="ds-eyebrow">The programme</span>

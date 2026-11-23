@@ -104,21 +104,19 @@ export default function PricingPage() {
         </div>
       </section>
 
-      {/* Pricing table */}
-      <section className="relative mx-auto mt-10 max-w-7xl px-6 pb-6 lg:px-10">
-        <PricingTable />
-      </section>
-
-      {/* Trust strip under the table */}
-      <section className="relative mx-auto mt-6 max-w-7xl px-6 lg:px-10">
+      {/* Pricing table and trust strip on a full-width forest band */}
+      <section className="relative mt-10 bg-[color:var(--color-forest)] py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-6 lg:px-10">
+          <PricingTable />
+        </div>
         <ScrollReveal>
-          <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-[11px] uppercase tracking-[0.22em] text-[color:var(--color-muted)]">
+          <div className="mx-auto mt-10 flex max-w-7xl flex-wrap items-center justify-center gap-x-8 gap-y-3 px-6 text-[11px] uppercase tracking-[0.22em] text-[#d1e3d7] lg:px-10">
             <span>3-month minimum, 6 recommended</span>
-            <span className="hidden h-1 w-1 rounded-full bg-[color:var(--color-line)] sm:block" />
+            <span className="hidden h-1 w-1 rounded-full bg-[color:var(--color-domigreen)] sm:block" />
             <span>No setup fees</span>
-            <span className="hidden h-1 w-1 rounded-full bg-[color:var(--color-line)] sm:block" />
+            <span className="hidden h-1 w-1 rounded-full bg-[color:var(--color-domigreen)] sm:block" />
             <span>Daily tracking, monthly review</span>
-            <span className="hidden h-1 w-1 rounded-full bg-[color:var(--color-line)] sm:block" />
+            <span className="hidden h-1 w-1 rounded-full bg-[color:var(--color-domigreen)] sm:block" />
             <span>Rolling after the minimum term</span>
           </div>
         </ScrollReveal>

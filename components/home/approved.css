@@ -1109,3 +1109,5 @@
 .ds-site.ds-home .ds-band-dark .ds-reviews-controls button{background:transparent;border-color:#4f7a68;color:var(--ds-paper)}
 .ds-site.ds-home .ds-band-dark .ds-reviews-controls button:hover{border-color:var(--ds-paper)}
 .ds-site.ds-home .ds-band-dark .ds-reviews-controls button:focus-visible{outline-color:var(--ds-green)}
+.ds-site.ds-home .ds-band-dark .ds-plan-bottom .ds-button{background:var(--ds-green);border-color:var(--ds-green);color:var(--ds-ink)}
+.ds-site.ds-home .ds-band-dark .ds-plan-bottom .ds-button:hover{background:#25e5aa}
