@@ -54,8 +54,7 @@ const NEXT_STEPS = [
   },
 ];
 
-const NOTE_LINE_1 = "Ex-recruiter";
-const NOTE_LINE_2 = "(5 years in the industry)";
+const NOTE = "Ex-recruiter";
 
 const arrowStroke = {
   fill: "none",
@@ -66,21 +65,19 @@ const arrowStroke = {
 };
 
 /**
- * Handwritten note in the left gutter beside the VSL, arrow curling into the
- * frame towards Jake. Only on wide screens, where the gutter has room.
+ * Handwritten note in the left gutter beside the VSL, arrow curling towards
+ * the frame and stopping short of it. Only on wide screens, where the gutter has room.
  */
 function GutterNote() {
   return (
     <div
       aria-hidden
-      className="pointer-events-none absolute right-[calc(100%+4px)] top-[14%] z-20 hidden w-[290px] text-[color:var(--color-domigreen)] xl:block"
+      className="pointer-events-none absolute right-[calc(100%+28px)] top-[16%] z-20 hidden w-[200px] text-white xl:block"
     >
       <p className="hand-note -rotate-[5deg] whitespace-nowrap text-right text-[28px]">
-        {NOTE_LINE_1}
-        <br />
-        {NOTE_LINE_2}
+        {NOTE}
       </p>
-      <svg viewBox="0 0 130 80" className="-mr-10 ml-auto mt-1 block w-[150px] overflow-visible" {...arrowStroke}>
+      <svg viewBox="0 0 130 80" className="ml-auto mr-3 mt-1 block w-[120px] overflow-visible" {...arrowStroke}>
         <path d="M24 6c-6 28 14 52 54 58 16 2 30 0 44-5" />
         <path d="M108 50l14 9-13 10" />
       </svg>
@@ -96,9 +93,7 @@ function PosterNote() {
   return (
     <div className="absolute left-[4%] top-[5%] text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.85)] xl:hidden">
       <p className="hand-note -rotate-[5deg] text-[clamp(17px,3.6vw,30px)]">
-        {NOTE_LINE_1}
-        <br />
-        {NOTE_LINE_2}
+        {NOTE}
       </p>
       <svg
         viewBox="0 0 150 60"
