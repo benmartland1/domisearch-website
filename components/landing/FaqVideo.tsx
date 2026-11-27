@@ -12,6 +12,8 @@ type Props = {
   duration: string;
   /** Label sent with the Meta `ViewContent` event fired on first play. */
   trackingName: string;
+  /** "light" for cream pages: white card, ink heading. */
+  tone?: "dark" | "light";
 };
 
 /**
@@ -19,7 +21,8 @@ type Props = {
  * pages. Same loading rule as VslPlayer: nothing is fetched until play.
  * Starting one pauses any other playing video so two never talk at once.
  */
-export function FaqVideo({ src, poster, question, duration, trackingName }: Props) {
+export function FaqVideo({ src, poster, question, duration, trackingName, tone = "dark" }: Props) {
+  const light = tone === "light";
   const videoRef = useRef<HTMLVideoElement>(null);
   const [started, setStarted] = useState(false);
 
@@ -40,7 +43,13 @@ export function FaqVideo({ src, poster, question, duration, trackingName }: Prop
   }
 
   return (
-    <div className="card flex h-full flex-col overflow-hidden">
+    <div
+      className={
+        light
+          ? "flex h-full flex-col overflow-hidden rounded-[1.5rem] border border-black/[0.08] bg-white transition-shadow duration-300 hover:shadow-[0_18px_44px_-24px_rgba(17,60,45,0.35)]"
+          : "card flex h-full flex-col overflow-hidden"
+      }
+    >
       <div className="relative bg-black">
         <video
           ref={videoRef}
@@ -79,7 +88,11 @@ export function FaqVideo({ src, poster, question, duration, trackingName }: Prop
         )}
       </div>
 
-      <h3 className="p-6 text-lg font-[600] leading-snug text-[color:var(--color-glacier)]">
+      <h3
+        className={`p-6 text-lg leading-snug ${
+          light ? "font-medium tracking-tight text-[color:var(--color-ink)]" : "font-[600] text-[color:var(--color-glacier)]"
+        }`}
+      >
         {question}
       </h3>
     </div>

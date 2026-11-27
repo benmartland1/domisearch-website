@@ -18,6 +18,8 @@ type Props = {
   showPill?: boolean;
   /** Decorative layer drawn over the poster until playback starts (e.g. a handwritten note). */
   posterOverlay?: ReactNode;
+  /** "light" for cream pages: softer frame border and shadow. */
+  tone?: "dark" | "light";
 };
 
 /**
@@ -36,6 +38,7 @@ export function VslPlayer({
   playbackRate = 1,
   showPill = true,
   posterOverlay,
+  tone = "dark",
 }: Props) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [started, setStarted] = useState(false);
@@ -83,7 +86,13 @@ export function VslPlayer({
       </div>
       )}
 
-      <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-black shadow-[0_40px_120px_-40px_rgba(1,232,144,0.28)]">
+      <div
+        className={`relative overflow-hidden rounded-2xl bg-black ${
+          tone === "light"
+            ? "border border-black/10 shadow-[0_30px_80px_-30px_rgba(17,60,45,0.45)]"
+            : "border border-white/10 shadow-[0_40px_120px_-40px_rgba(1,232,144,0.28)]"
+        }`}
+      >
         <video
           ref={videoRef}
           className="block aspect-video w-full"

@@ -11,6 +11,8 @@ type Props = {
   href: string | null;
   /** Element the fallback state scrolls to and highlights. */
   fallbackTargetId?: string;
+  /** "light" for cream pages: the hint line uses the ink palette. */
+  tone?: "dark" | "light";
 };
 
 const HIGHLIGHT_CLASS = "step-highlight";
@@ -77,6 +79,7 @@ function GoogleCalendarIcon() {
 export function AddToGoogleCalendar({
   href,
   fallbackTargetId = "check-your-inbox",
+  tone = "dark",
 }: Props) {
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -126,7 +129,11 @@ export function AddToGoogleCalendar({
         </button>
       )}
 
-      <p className="mt-3 max-w-sm text-center text-[13px] leading-relaxed text-[color:var(--color-fog)]/60">
+      <p
+        className={`mt-3 max-w-sm text-center text-[13px] leading-relaxed ${
+          tone === "light" ? "text-[color:var(--color-ink-3)]" : "text-[color:var(--color-fog)]/60"
+        }`}
+      >
         Prefer email? Your calendar invite is already in your inbox &mdash; just hit yes.
       </p>
     </div>
