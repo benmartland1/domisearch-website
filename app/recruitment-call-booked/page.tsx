@@ -77,7 +77,7 @@ function GutterNote() {
       <p className="hand-note -rotate-[5deg] whitespace-nowrap text-right text-[28px]">
         {NOTE}
       </p>
-      <svg viewBox="0 0 130 80" className="ml-auto mr-3 mt-1 block w-[120px] overflow-visible" {...arrowStroke}>
+      <svg viewBox="0 0 130 80" className="-mr-[34px] ml-auto mt-1 block w-[120px] overflow-visible" {...arrowStroke}>
         <path d="M24 6c-6 28 14 52 54 58 16 2 30 0 44-5" />
         <path d="M108 50l14 9-13 10" />
       </svg>
