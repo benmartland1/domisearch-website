@@ -96,7 +96,7 @@ export default async function RecruitmentCallBookedPage({
       </header>
 
       {/* ---------- Confirmation + VSL ---------- */}
-      <section className="relative mx-auto max-w-4xl px-6 pt-8 lg:px-10">
+      <section className="relative mx-auto max-w-4xl px-6 pt-2 lg:px-10">
         <span
           aria-hidden
           className="glow pointer-events-none"
@@ -124,11 +124,11 @@ export default async function RecruitmentCallBookedPage({
             </svg>
           </div>
 
-          <h1 className="display mt-7 text-balance text-[clamp(2.1rem,6vw,3.6rem)]">
+          <h1 className="display mt-5 text-balance text-[clamp(2.1rem,6vw,3.6rem)]">
             {firstName ? `You're booked, ${firstName}.` : "You're booked."}
           </h1>
 
-          <p className="mx-auto mt-5 max-w-xl text-pretty text-lg leading-relaxed text-[color:var(--color-fog)]/80">
+          <p className="mx-auto mt-4 max-w-xl text-pretty text-lg leading-relaxed text-[color:var(--color-fog)]/80">
             {bookedTime ? (
               <>
                 Your call is confirmed for{" "}
@@ -144,12 +144,13 @@ export default async function RecruitmentCallBookedPage({
           </p>
         </div>
 
-        <div className="relative mt-12">
+        <div className="relative mt-7">
           <VslPlayer
             src={`${MEDIA}/vsl.mp4`}
             poster={`${MEDIA}/vsl-poster.jpg`}
             duration={VSL_DURATION}
             playbackRate={VSL_PLAYBACK_RATE}
+            showPill={false}
             title="A message from Jake Duffy, co-founder of DomiSearch, before your call"
             trackingName="Recruitment Thank You VSL"
           />
@@ -207,7 +208,7 @@ export default async function RecruitmentCallBookedPage({
         <TrustpilotRating />
       </section>
 
-      <Testimonials />
+      <Testimonials tone="dark" />
 
       <footer className="mx-auto mt-28 max-w-3xl px-6 pb-24 text-center lg:px-10">
         <p className="text-sm leading-relaxed text-[color:var(--color-fog)]/60">

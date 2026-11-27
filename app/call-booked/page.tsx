@@ -197,7 +197,7 @@ export default async function ThankYouPage({
         <TrustpilotRating />
       </section>
 
-      <Testimonials />
+      <Testimonials tone="dark" />
 
       <footer className="mx-auto mt-28 max-w-3xl px-6 pb-24 text-center lg:px-10">
         <p className="text-sm leading-relaxed text-[color:var(--color-fog)]/60">

@@ -14,6 +14,8 @@ type Props = {
   title: string;
   /** Default playback speed, e.g. 1.15. Viewers can still change it in the controls. */
   playbackRate?: number;
+  /** Show the green "Watch this first" pill above the frame. */
+  showPill?: boolean;
 };
 
 /**
@@ -30,6 +32,7 @@ export function VslPlayer({
   trackingName = "Thank You VSL",
   title,
   playbackRate = 1,
+  showPill = true,
 }: Props) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [started, setStarted] = useState(false);
@@ -56,6 +59,7 @@ export function VslPlayer({
     <div>
       {/* Green pill above the frame - the loudest "press this" cue on the page.
           Stays put once playback starts so nothing below it shifts. */}
+      {showPill && (
       <div className="mb-6 flex justify-center">
         <button
           type="button"
@@ -74,6 +78,7 @@ export function VslPlayer({
           <span>Watch this first{duration ? ` (${duration})` : ""}</span>
         </button>
       </div>
+      )}
 
       <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-black shadow-[0_40px_120px_-40px_rgba(1,232,144,0.28)]">
         <video

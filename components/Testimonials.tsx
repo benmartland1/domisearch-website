@@ -164,9 +164,14 @@ type TestimonialsProps = {
    * the Google Ads page keeps the Ads-specific ones.
    */
   only?: string[];
+  /** "dark" for the black post-booking pages, where the ink tokens are unreadable. */
+  tone?: "light" | "dark";
 };
 
-export function Testimonials({ showBookCall = false, only }: TestimonialsProps = {}) {
+export function Testimonials({ showBookCall = false, only, tone = "light" }: TestimonialsProps = {}) {
+  const dark = tone === "dark";
+  const textCls = dark ? "text-white" : "text-[color:var(--color-ink)]";
+  const mutedCls = dark ? "text-white/60" : "text-[color:var(--color-muted)]";
   const pool = only ? testimonials.filter((t) => only.includes(t.name)) : testimonials;
   const featured = pool.find((t) => t.featured) ?? pool[0];
   const others = pool.filter((t) => t !== featured);
@@ -203,7 +208,7 @@ export function Testimonials({ showBookCall = false, only }: TestimonialsProps =
                 Featured · {featured.company}
               </div>
               <blockquote
-                className="mt-6 max-w-3xl text-balance text-2xl leading-snug text-[color:var(--color-ink)] sm:text-3xl lg:text-[2.1rem]"
+                className={`mt-6 max-w-3xl text-balance text-2xl leading-snug ${textCls} sm:text-3xl lg:text-[2.1rem]`}
                 style={{ fontWeight: 500, letterSpacing: "-0.015em" }}
               >
                 &ldquo;{featured.quote}&rdquo;
@@ -211,10 +216,10 @@ export function Testimonials({ showBookCall = false, only }: TestimonialsProps =
               <figcaption className="mt-8 flex items-center gap-4">
                 <Avatar testimonial={featured} size="lg" />
                 <div>
-                  <div className="text-sm font-[600] text-[color:var(--color-ink)]">
+                  <div className={`text-sm font-[600] ${textCls}`}>
                     {featured.name}
                   </div>
-                  <div className="text-xs uppercase tracking-[0.18em] text-[color:var(--color-muted)]">
+                  <div className={`text-xs uppercase tracking-[0.18em] ${mutedCls}`}>
                     {featured.role} · {featured.company}
                   </div>
                 </div>
@@ -227,7 +232,7 @@ export function Testimonials({ showBookCall = false, only }: TestimonialsProps =
                   alt={featured.company}
                   width={120}
                   height={40}
-                  className="h-8 w-auto opacity-75 brightness-0"
+                  className={`h-8 w-auto opacity-75 brightness-0 ${dark ? "invert" : ""}`}
                   sizes="120px"
                 />
               </div>
@@ -247,7 +252,7 @@ export function Testimonials({ showBookCall = false, only }: TestimonialsProps =
                 style={{ background: t.accent, opacity: 0.55 }}
               />
               <blockquote
-                className="text-lg leading-snug text-[color:var(--color-ink)]"
+                className={`text-lg leading-snug ${textCls}`}
                 style={{ fontWeight: 500, letterSpacing: "-0.01em" }}
               >
                 &ldquo;{t.quote}&rdquo;
@@ -255,10 +260,10 @@ export function Testimonials({ showBookCall = false, only }: TestimonialsProps =
               <figcaption className="mt-6 flex items-center gap-3">
                 <Avatar testimonial={t} size="md" />
                 <div>
-                  <div className="text-sm font-[600] text-[color:var(--color-ink)]">
+                  <div className={`text-sm font-[600] ${textCls}`}>
                     {t.name}
                   </div>
-                  <div className="text-xs uppercase tracking-[0.15em] text-[color:var(--color-muted)]">
+                  <div className={`text-xs uppercase tracking-[0.15em] ${mutedCls}`}>
                     {t.role} · {t.company}
                   </div>
                 </div>
