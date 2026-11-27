@@ -22,7 +22,7 @@ const nextConfig = {
   // reads — without this the files are missing from the serverless bundle and
   // those sections silently degrade.
   outputFileTracingIncludes: {
-    "/call-booked": ["./content/case-studies/**/*", "./public/testimonials/**/*"],
+    "/call-booked": ["./content/case-studies/**/*"],
   },
   async redirects() {
     return [

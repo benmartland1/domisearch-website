@@ -1,19 +1,26 @@
 import type { Metadata , Viewport } from "next";
-import Link from "next/link";
-import Image from "next/image";
 import { AddToGoogleCalendar } from "@/components/landing/AddToGoogleCalendar";
 import { TrackSchedule } from "@/components/landing/TrackSchedule";
-import { TrustpilotRating } from "@/components/landing/TrustpilotRating";
 import { VslPlayer } from "@/components/landing/VslPlayer";
 import { CaseStudyCard } from "@/components/CaseStudyCard";
-import { Testimonials } from "@/components/Testimonials";
+import {
+  BOOKED_THEME_COLOR,
+  BookedFooter,
+  BookedHero,
+  BookedPage,
+  INBOX_STEP_ID,
+  NextSteps,
+  ReviewsBand,
+  SectionLabel,
+  type NextStep,
+} from "@/components/booked/BookedLight";
 import { getFeaturedCaseStudies } from "@/lib/case-studies";
 import { buildGoogleCalendarUrl } from "@/lib/google-calendar";
 import { businessNameFrom, firstNameFrom, formatBookedTime, one } from "@/lib/booking-params";
 import { site } from "@/lib/site";
 
-/** Dark landing page: keep the browser chrome dark. */
-export const viewport: Viewport = { themeColor: "#090909", width: "device-width", initialScale: 1 };
+/** Cream page, matching the main site: keep the mobile browser chrome cream too. */
+export const viewport: Viewport = { themeColor: BOOKED_THEME_COLOR, width: "device-width", initialScale: 1 };
 
 export const metadata: Metadata = {
   title: "You're booked · DomiSearch",
@@ -25,10 +32,7 @@ const VSL_SRC = "/vsl/thank-you-vsl.mp4";
 const VSL_POSTER = "/vsl/thank-you-vsl-poster.jpg";
 const VSL_DURATION = "1:31";
 
-/** Anchor on the first step - the "Add to Google Calendar" fallback scrolls here. */
-const INBOX_STEP_ID = "check-your-inbox";
-
-const NEXT_STEPS = [
+const NEXT_STEPS: NextStep[] = [
   {
     id: INBOX_STEP_ID,
     title: "Check your inbox",
@@ -74,143 +78,49 @@ export default async function ThankYouPage({
   const [featuredCaseStudy] = getFeaturedCaseStudies(1);
 
   return (
-    <div className="relative">
+    <BookedPage>
       {/* Fires the Meta `Schedule` conversion on load */}
       <TrackSchedule contentName="Discovery Call" />
 
-      <header className="mx-auto flex max-w-7xl items-center px-6 py-7 lg:px-10">
-        <Link href="/" aria-label="DomiSearch home" className="flex items-center">
-          <Image
-            src="/brand/logo.png"
-            alt="DomiSearch"
-            width={178}
-            height={28}
-            priority
-            className="logo-mark h-[22px] w-auto sm:h-7"
-          />
-        </Link>
-      </header>
-
-      {/* ---------- Confirmation + VSL ---------- */}
-      <section className="relative mx-auto max-w-4xl px-6 pt-8 lg:px-10">
-        <span
-          aria-hidden
-          className="glow pointer-events-none"
-          style={{
-            width: 760,
-            height: 520,
-            background: "var(--color-domigreen)",
-            top: -140,
-            left: "50%",
-            transform: "translateX(-50%)",
-            opacity: 0.16,
-          }}
-        />
-
-        <div className="relative text-center">
-          <div className="mx-auto grid h-14 w-14 place-items-center rounded-full bg-[color:var(--color-domigreen)]">
-            <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" aria-hidden>
-              <path
-                d="M5 12.5l4.2 4.2L19 7"
-                stroke="var(--color-charcoal)"
-                strokeWidth="2.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </div>
-
-          <h1 className="display mt-7 text-balance text-[clamp(2.1rem,6vw,3.6rem)]">
-            {firstName ? `You're booked, ${firstName}.` : "You're booked."}
-          </h1>
-
-          <p className="mx-auto mt-5 max-w-xl text-pretty text-lg leading-relaxed text-[color:var(--color-fog)]/80">
-            {bookedTime ? (
-              <>
-                Your call is confirmed for{" "}
-                <strong className="font-[600] text-[color:var(--color-glacier)]">
-                  {bookedTime}
-                </strong>
-                , and the calendar invite is on its way.
-              </>
-            ) : (
-              <>
-                Your call is confirmed and the calendar invite is on its way.
-              </>
-            )}{" "}
-            One thing before we speak &mdash; watch the short video below.
-          </p>
-        </div>
-
-        <div className="relative mt-12">
+      <BookedHero firstName={firstName} bookedTime={bookedTime}>
+        <div className="relative mt-8">
           <VslPlayer
             src={VSL_SRC}
             poster={VSL_POSTER}
             duration={VSL_DURATION}
+            tone="light"
             title={`A message from ${site.founder} before your call`}
             trackingName="Thank You VSL"
           />
         </div>
 
         <div className="mt-10">
-          <AddToGoogleCalendar href={calendarUrl} fallbackTargetId={INBOX_STEP_ID} />
+          <AddToGoogleCalendar href={calendarUrl} fallbackTargetId={INBOX_STEP_ID} tone="light" />
         </div>
-      </section>
+      </BookedHero>
 
-      {/* ---------- What happens next ---------- */}
-      <section className="mx-auto mt-24 max-w-5xl px-6 lg:px-10">
-        <h2 className="eyebrow text-center">What happens next</h2>
-        <div className="mt-10 grid gap-4 sm:grid-cols-3">
-          {NEXT_STEPS.map((step, i) => (
-            <div key={step.title} id={step.id} className="card h-full p-7">
-              <div className="display text-3xl text-[color:var(--color-domigreen)]">
-                0{i + 1}
-              </div>
-              <h3 className="mt-5 text-lg font-[600] text-[color:var(--color-glacier)]">
-                {step.title}
-              </h3>
-              <p className="mt-3 text-sm leading-relaxed text-[color:var(--color-fog)]/75">
-                {step.body}
-              </p>
-            </div>
-          ))}
-        </div>
-      </section>
+      <NextSteps steps={NEXT_STEPS} />
 
       {/* ---------- Proof: case study ---------- */}
       {featuredCaseStudy && (
-        <section className="mx-auto mt-28 max-w-7xl px-6 lg:px-10">
-          <div className="text-center">
-            <h2 className="eyebrow">While you wait</h2>
-            <p className="mx-auto mt-5 max-w-2xl text-balance text-2xl font-[500] leading-snug tracking-tight text-[color:var(--color-glacier)] sm:text-3xl">
-              Here&apos;s what this looks like when it works.
-            </p>
-          </div>
-          <div className="mt-14">
-            <CaseStudyCard caseStudy={featuredCaseStudy} variant="featured" />
+        <section className="border-t border-black/[0.07] bg-[color:var(--color-paper-2)]/50">
+          <div className="mx-auto max-w-7xl px-6 py-16 sm:py-24 lg:px-10">
+            <div className="text-center">
+              <SectionLabel>While you wait</SectionLabel>
+              <h2 className="mx-auto mt-4 max-w-2xl text-balance text-[clamp(1.8rem,4vw,2.8rem)] font-medium leading-[1.06] tracking-[-0.03em] text-[color:var(--color-ink)]">
+                Here&apos;s what this looks like{" "}
+                <span className="text-[color:var(--color-ink-3)]">when it works</span>
+              </h2>
+            </div>
+            <div className="mt-10 sm:mt-12">
+              <CaseStudyCard caseStudy={featuredCaseStudy} variant="featured" />
+            </div>
           </div>
         </section>
       )}
 
-      {/* ---------- Proof: Trustpilot + testimonials ---------- */}
-      <section className="mx-auto mt-20 max-w-3xl px-6 lg:px-10">
-        <TrustpilotRating />
-      </section>
-
-      <Testimonials tone="dark" />
-
-      <footer className="mx-auto mt-28 max-w-3xl px-6 pb-24 text-center lg:px-10">
-        <p className="text-sm leading-relaxed text-[color:var(--color-fog)]/60">
-          Need to move the call? Use the reschedule link in your confirmation email, or reply to it
-          directly &mdash; it comes straight to {site.founder}.
-        </p>
-        <a
-          href={`mailto:${site.email}`}
-          className="mt-4 inline-block text-sm font-medium text-[color:var(--color-domigreen)] hover:underline"
-        >
-          {site.email}
-        </a>
-      </footer>
-    </div>
+      <ReviewsBand />
+      <BookedFooter />
+    </BookedPage>
   );
 }
