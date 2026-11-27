@@ -43,6 +43,7 @@ const HIDDEN_ROUTES = [
   "/studio",
   "/onboarding",
   "/call-booked",
+  "/recruitment-call-booked",
   "/ai-visibility-report",
   "/ai-visibility-roadmap",
   "/taxd-case-study",

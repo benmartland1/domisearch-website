@@ -12,6 +12,8 @@ type Props = {
   trackingName?: string;
   /** Accessible label for the video element. */
   title: string;
+  /** Default playback speed, e.g. 1.15. Viewers can still change it in the controls. */
+  playbackRate?: number;
 };
 
 /**
@@ -27,14 +29,23 @@ export function VslPlayer({
   duration,
   trackingName = "Thank You VSL",
   title,
+  playbackRate = 1,
 }: Props) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [started, setStarted] = useState(false);
+
+  /** Browsers reset `playbackRate` to `defaultPlaybackRate` on load, so set both. */
+  function applyRate(video: HTMLVideoElement) {
+    if (playbackRate === 1) return;
+    video.defaultPlaybackRate = playbackRate;
+    video.playbackRate = playbackRate;
+  }
 
   function play() {
     const video = videoRef.current;
     if (!video) return;
     setStarted(true);
+    applyRate(video);
     trackMeta("ViewContent", { content_name: trackingName, content_type: "video" });
     void video.play().catch(() => {
       /* Autoplay blocked or codec issue - native controls are visible, let the user retry. */
@@ -74,6 +85,7 @@ export function VslPlayer({
           controls={started}
           title={title}
           onPlay={() => setStarted(true)}
+          onLoadedMetadata={(e) => applyRate(e.currentTarget)}
         >
           <source src={src} type="video/mp4" />
           Your browser doesn&apos;t support embedded video.{" "}

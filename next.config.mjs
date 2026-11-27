@@ -23,6 +23,7 @@ const nextConfig = {
   // those sections silently degrade.
   outputFileTracingIncludes: {
     "/call-booked": ["./content/case-studies/**/*", "./public/testimonials/**/*"],
+    "/recruitment-call-booked": ["./public/testimonials/**/*"],
   },
   async redirects() {
     return [
