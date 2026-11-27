@@ -54,6 +54,64 @@ const NEXT_STEPS = [
   },
 ];
 
+const NOTE_LINE_1 = "Ex-recruiter";
+const NOTE_LINE_2 = "(5 years in the industry)";
+
+const arrowStroke = {
+  fill: "none",
+  stroke: "currentColor",
+  strokeWidth: 2,
+  strokeLinecap: "round" as const,
+  strokeLinejoin: "round" as const,
+};
+
+/**
+ * Handwritten note in the left gutter beside the VSL, arrow curling into the
+ * frame towards Jake. Only on wide screens, where the gutter has room.
+ */
+function GutterNote() {
+  return (
+    <div
+      aria-hidden
+      className="pointer-events-none absolute right-[calc(100%+4px)] top-[14%] z-20 hidden w-[290px] text-[color:var(--color-domigreen)] xl:block"
+    >
+      <p className="hand-note -rotate-[5deg] whitespace-nowrap text-right text-[28px]">
+        {NOTE_LINE_1}
+        <br />
+        {NOTE_LINE_2}
+      </p>
+      <svg viewBox="0 0 130 80" className="-mr-10 ml-auto mt-1 block w-[150px] overflow-visible" {...arrowStroke}>
+        <path d="M24 6c-6 28 14 52 54 58 16 2 30 0 44-5" />
+        <path d="M108 50l14 9-13 10" />
+      </svg>
+    </div>
+  );
+}
+
+/**
+ * The same note drawn on the poster itself for narrower screens, where there
+ * is no gutter. It disappears once the video starts.
+ */
+function PosterNote() {
+  return (
+    <div className="absolute left-[4%] top-[5%] text-white drop-shadow-[0_2px_6px_rgba(0,0,0,0.85)] xl:hidden">
+      <p className="hand-note -rotate-[5deg] text-[clamp(17px,3.6vw,30px)]">
+        {NOTE_LINE_1}
+        <br />
+        {NOTE_LINE_2}
+      </p>
+      <svg
+        viewBox="0 0 150 60"
+        className="ml-[18%] mt-1 block w-[clamp(70px,16vw,170px)] overflow-visible"
+        {...arrowStroke}
+      >
+        <path d="M6 4c6 26 34 44 132 44" />
+        <path d="M126 38l13 10-13 9" />
+      </svg>
+    </div>
+  );
+}
+
 export default async function RecruitmentCallBookedPage({
   searchParams,
 }: {
@@ -145,12 +203,14 @@ export default async function RecruitmentCallBookedPage({
         </div>
 
         <div className="relative mt-7">
+          <GutterNote />
           <VslPlayer
             src={`${MEDIA}/vsl.mp4`}
             poster={`${MEDIA}/vsl-poster.jpg`}
             duration={VSL_DURATION}
             playbackRate={VSL_PLAYBACK_RATE}
             showPill={false}
+            posterOverlay={<PosterNote />}
             title="A message from Jake Duffy, co-founder of DomiSearch, before your call"
             trackingName="Recruitment Thank You VSL"
           />

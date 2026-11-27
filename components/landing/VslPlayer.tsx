@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { trackMeta } from "@/lib/meta";
 
 type Props = {
@@ -16,6 +16,8 @@ type Props = {
   playbackRate?: number;
   /** Show the green "Watch this first" pill above the frame. */
   showPill?: boolean;
+  /** Decorative layer drawn over the poster until playback starts (e.g. a handwritten note). */
+  posterOverlay?: ReactNode;
 };
 
 /**
@@ -33,6 +35,7 @@ export function VslPlayer({
   title,
   playbackRate = 1,
   showPill = true,
+  posterOverlay,
 }: Props) {
   const videoRef = useRef<HTMLVideoElement>(null);
   const [started, setStarted] = useState(false);
@@ -96,6 +99,12 @@ export function VslPlayer({
           Your browser doesn&apos;t support embedded video.{" "}
           <a href={src}>Download the video</a> instead.
         </video>
+
+        {!started && posterOverlay && (
+          <div className="pointer-events-none absolute inset-0 z-10" aria-hidden>
+            {posterOverlay}
+          </div>
+        )}
 
         {!started && (
           <button

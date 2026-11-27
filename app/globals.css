@@ -985,3 +985,19 @@ body:has(.ds-site) {
   height: 100%;
   border: 0;
 }
+
+/* ---- Handwritten annotation (dark landing pages) ----
+   Same Caveat face as the homepage margin notes, unscoped from .ds-site. */
+@font-face {
+  font-family: "DSHand";
+  src: url("/fonts/Caveat-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+.hand-note {
+  font-family: "DSHand", "Caveat", cursive;
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+}
