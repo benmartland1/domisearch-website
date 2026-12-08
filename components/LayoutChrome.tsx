@@ -25,6 +25,8 @@ const BARE_ROUTES = [
   "/healthcare",
   // The AEO service page uses the homepage's own ticker, nav and footer.
   "/services/aeo",
+  // "Our approach" is built the same way as the AEO page.
+  "/methodology",
   // Sanity Studio renders its own full-viewport UI.
   "/studio",
   // The onboarding questionnaire, served on onboarding.domisearch.com. It has

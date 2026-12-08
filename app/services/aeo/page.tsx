@@ -330,11 +330,19 @@ export default async function AEOPage() {
               <span className="ds-eyebrow">The programme</span>
               <h2>We don’t guess. We reverse engineer.</h2>
             </div>
-            <p className="ds-lead">
-              We examine which brands and sources appear in the AI answers your potential clients read,
-              then use that evidence to guide six areas of work. Each is named, scoped and agreed before
-              we start.
-            </p>
+            <div>
+              <p className="ds-lead">
+                We examine which brands and sources appear in the AI answers your potential clients read,
+                then use that evidence to guide six areas of work. Each is named, scoped and agreed before
+                we start.
+              </p>
+              <a className="ds-text-link ds-aeo-method-link" href="/methodology">
+                How the research shapes the work{" "}
+                <span className="ds-icon" aria-hidden="true">
+                  <ArrowRight />
+                </span>
+              </a>
+            </div>
           </div>
           {programme.map((row, r) => (
             <div key={r} className={`ds-timeline${r > 0 ? " ds-aeo-timeline-next" : ""}`}>

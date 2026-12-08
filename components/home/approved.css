@@ -1111,3 +1111,71 @@
 .ds-site.ds-home .ds-band-dark .ds-reviews-controls button:focus-visible{outline-color:var(--ds-green)}
 .ds-site.ds-home .ds-band-dark .ds-plan-bottom .ds-button{background:var(--ds-green);border-color:var(--ds-green);color:var(--ds-ink)}
 .ds-site.ds-home .ds-band-dark .ds-plan-bottom .ds-button:hover{background:#25e5aa}
+/* ===== /methodology ("Our approach"). Built on the .ds-aeo hero; one forest band (measurement), like the other inner pages. ===== */
+.ds-site .ds-method-hero{align-items:end}
+.ds-site .ds-method-hero h1{max-width:13em}
+.ds-site .ds-method-facts{background:#e9eee4;border-radius:3px;padding:32px 34px 14px}
+.ds-site .ds-method-facts h2.ds-eyebrow{font-size:11px!important;line-height:1.5!important;letter-spacing:1.5px!important;font-weight:700;margin-bottom:8px;color:var(--ds-forest)}
+.ds-site .ds-method-facts ul{list-style:none;margin:0;padding:0}
+.ds-site .ds-method-facts li{display:flex;flex-direction:column;gap:5px;padding:20px 0;border-top:1px solid #c9d3c4}
+.ds-site .ds-method-facts li:first-child{border-top:0}
+.ds-site .ds-method-facts strong{font-size:19px;font-weight:500;letter-spacing:-.4px;line-height:1.35;color:var(--ds-ink)}
+.ds-site .ds-method-facts li>span{font-size:15px;line-height:1.6;color:#34463c}
+.ds-site .ds-method-engines{display:flex!important;flex-direction:row!important;gap:12px;margin-top:8px}
+.ds-site .ds-method-process{border-top:1px solid var(--ds-line);display:grid;grid-template-columns:.85fr 1.15fr;gap:0 72px;align-items:start}
+.ds-site .ds-method-intro{position:sticky;top:32px}
+.ds-site .ds-method-intro h2{margin-bottom:20px}
+.ds-site .ds-method-intro .ds-lead{max-width:28em}
+.ds-site .ds-method-cycle{list-style:none;margin:30px 0 0;padding:20px 0 0;border-top:1px solid var(--ds-line);display:flex;flex-wrap:wrap;gap:10px 8px;font-size:13px;font-weight:500;color:var(--ds-forest)}
+.ds-site .ds-method-cycle li{display:inline-flex;align-items:center;gap:8px}
+.ds-site .ds-method-cycle-arrow{display:inline-flex;color:#9aaea0}
+.ds-site .ds-method-cycle-arrow svg{width:14px;height:14px}
+.ds-site .ds-method-stages{list-style:none;margin:0;padding:0;position:relative}
+.ds-site .ds-method-stages::before{content:'';position:absolute;left:23px;top:24px;bottom:24px;width:1px;background:#9aaea0}
+.ds-site .ds-method-stage{display:grid;grid-template-columns:48px 1fr;gap:26px;padding:0 0 42px;position:relative}
+.ds-site .ds-method-stage:last-child{padding-bottom:0}
+.ds-site .ds-method-num{width:48px;height:48px;border-radius:50%;background:var(--ds-paper);border:1px solid #9aaea0;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:700;color:var(--ds-forest);position:relative;z-index:1}
+.ds-site .ds-method-stage:last-child .ds-method-num{background:var(--ds-forest);border-color:var(--ds-forest);color:var(--ds-green)}
+.ds-site .ds-method-phase{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.4px;color:#536157;margin:4px 0 8px}
+.ds-site .ds-method-stage h3{font-size:24px;margin-bottom:12px}
+.ds-site .ds-page .ds-method-stage p{font-size:16px;line-height:1.7;color:#34463c;max-width:36em}
+.ds-site .ds-page .ds-method-stage p.ds-method-why{margin-top:14px;padding:13px 16px;background:#e9eee4;border-left:3px solid var(--ds-green);border-radius:0 3px 3px 0;font-size:15px;color:var(--ds-ink)}
+.ds-site .ds-method-why b{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.3px;color:var(--ds-forest);margin-bottom:3px}
+.ds-site .ds-method-loop{grid-column:2;margin-top:28px;padding-top:20px;border-top:1px solid var(--ds-line);font-size:15px;font-weight:500;color:var(--ds-forest)}
+.ds-site .ds-method-loop span{display:inline-block;margin-right:8px;font-size:20px;font-family:Arial,sans-serif}
+.ds-site .ds-method-measure{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.ds-site .ds-method-measure-copy h2{margin-bottom:22px}
+.ds-site.ds-home .ds-page .ds-method-measure-copy p{font-size:16px;line-height:1.75;margin-top:16px;max-width:34em}
+.ds-site.ds-home .ds-page .ds-method-measure-copy p.ds-lead{color:#e2ebe5}
+.ds-site .ds-method-signals{background:#0d3124;border:1px solid #2c5a48;border-radius:4px;padding:30px 32px}
+.ds-site.ds-home .ds-page .ds-method-signals h3{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1.4px;line-height:1.5;color:var(--ds-green);margin-bottom:8px}
+.ds-site .ds-method-signals ol{list-style:none;margin:0;padding:0}
+.ds-site .ds-method-signals li{display:grid;grid-template-columns:34px 1fr;gap:16px;padding:18px 0;border-top:1px solid #2c5a48}
+.ds-site .ds-method-signals li:first-child{border-top:0}
+.ds-site .ds-method-signal-num{width:34px;height:34px;border-radius:50%;border:1px solid #4f7a68;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--ds-green)}
+.ds-site .ds-method-signals strong{display:block;font-size:18px;font-weight:500;letter-spacing:-.3px;color:var(--ds-paper);margin-bottom:4px}
+.ds-site.ds-home .ds-page .ds-method-signals li p{font-size:15px;line-height:1.65;color:#d1e3d7}
+.ds-site.ds-home .ds-page .ds-method-signals .ds-method-signals-note{margin-top:6px;padding-top:16px;border-top:1px solid #2c5a48;font-size:13px;line-height:1.7;color:#a9c2b4}
+.ds-site.ds-method .ds-faq-list summary{font-size:16px}
+.ds-site.ds-method .ds-faq-list details p{font-size:15px}
+@media(max-width:1000px){
+ .ds-site .ds-method-process{grid-template-columns:1fr;gap:40px}
+ .ds-site .ds-method-intro{position:static}
+ .ds-site .ds-method-loop{grid-column:1;margin-top:0}
+ .ds-site .ds-method-measure{grid-template-columns:1fr;gap:40px}
+}
+@media(max-width:700px){
+ .ds-site .ds-method-hero{align-items:start}
+ .ds-site .ds-method-facts{padding:24px 22px 8px}
+ .ds-site .ds-method-facts strong{font-size:17px}
+ .ds-site .ds-method-stages::before{left:17px}
+ .ds-site .ds-method-stage{grid-template-columns:36px 1fr;gap:16px;padding-bottom:34px}
+ .ds-site .ds-method-num{width:36px;height:36px;font-size:12px}
+ .ds-site .ds-method-stage h3{font-size:21px!important}
+ .ds-site .ds-method-signals{padding:22px 20px}
+ .ds-site.ds-method .ds-faq-list summary{font-size:15px}
+}
+/* contextual links to /methodology from the homepage process and the AEO programme */
+.ds-site .ds-journey-cta-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px 28px}
+.ds-site .ds-aeo-method-link{margin-top:18px}
+@media(max-width:700px){.ds-site .ds-journey-cta-actions{flex-direction:column-reverse;align-items:flex-start}}

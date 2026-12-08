@@ -37,6 +37,7 @@ export const site = {
   /** Google Ads is deliberately absent here: it is a secondary service, reached from the footer. */
   nav: [
     { label: "AI Search", href: "/services/aeo" },
+    { label: "Our approach", href: "/methodology" },
     { label: "Sectors", sectors: true },
     { label: "About", href: "/about" },
     { label: "Blog", href: "/blog" },

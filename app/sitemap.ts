@@ -12,6 +12,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "",
     "/services/google-ads",
     "/services/aeo",
+    "/methodology",
     "/recruitment",
     "/accountants",
     "/healthcare",
@@ -30,6 +31,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       path === ""
         ? 1
         : path.startsWith("/services") ||
+          path === "/methodology" ||
           path === "/recruitment" ||
           path === "/accountants" ||
           path === "/healthcare"

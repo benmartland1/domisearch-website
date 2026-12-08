@@ -411,9 +411,14 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
 
           <div className="ds-journey-cta">
             <p>Want to see how this would work for your business?</p>
-            <ExternalLink className="ds-button" href={site.calendly}>
-              Book a call <Arrow />
-            </ExternalLink>
+            <div className="ds-journey-cta-actions">
+              <a className="ds-text-link" href="/methodology">
+                How our research works <span className="ds-icon" aria-hidden="true"><ArrowUpRight /></span>
+              </a>
+              <ExternalLink className="ds-button" href={site.calendly}>
+                Book a call <Arrow />
+              </ExternalLink>
+            </div>
           </div>
         </section>
 

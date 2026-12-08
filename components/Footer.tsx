@@ -32,6 +32,7 @@ export function Footer({ note }: { note?: string }) {
         <div className="ds-footer-links">
           <strong>Services</strong>
           <Link href="/services/aeo">AI Search Visibility</Link>
+          <Link href="/methodology">Our approach</Link>
           <Link href="/services/google-ads">Google Ads Management</Link>
           <Link href="/#results">Client results</Link>
           <Link href={site.calendly} target="_blank" rel="noopener">Book a call <ArrowUpRight /></Link>
