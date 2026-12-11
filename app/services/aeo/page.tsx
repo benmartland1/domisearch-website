@@ -10,7 +10,6 @@ import { ReviewsCarousel } from "@/components/home/ReviewsCarousel";
 import { Ticker } from "@/components/home/Ticker";
 import { serviceSchema, faqSchema, breadcrumbSchema } from "@/lib/schema";
 import { site } from "@/lib/site";
-import { aeoPricingSentence } from "@/lib/pricing";
 import { getTrustpilotReviewCount, trustpilotReviews } from "@/lib/trustpilot";
 
 /*
@@ -168,7 +167,8 @@ const faqs = [
   },
   {
     question: "What does it cost?",
-    answer: `${aeoPricingSentence} Pricing covers one business and its agreed services and markets; additional territories are agreed on the call. Full details are on the pricing page.`,
+    answer:
+      "Pricing depends on your business, the services and markets in scope and how competitive your territory is, so we scope it on a short call rather than publish a fixed figure. There are no setup fees.",
   },
   {
     question: "Which businesses do you work with?",
@@ -247,8 +247,8 @@ export default async function AEOPage() {
               <a className="ds-button" href={site.calendly} target="_blank" rel="noopener noreferrer">
                 Book a call <Arrow />
               </a>
-              <a className="ds-text-link" href="/pricing">
-                See pricing{" "}
+              <a className="ds-text-link" href="/methodology">
+                See our approach{" "}
                 <span className="ds-icon" aria-hidden="true">
                   <ArrowRight />
                 </span>

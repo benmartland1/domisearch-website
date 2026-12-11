@@ -29,7 +29,6 @@ export const professionalServiceSchema = {
   telephone: site.phone,
   email: site.email,
   image: `${site.url}/brand/logo-square.png`,
-  priceRange: "£££",
   address: {
     "@type": "PostalAddress",
     addressLocality: site.city,

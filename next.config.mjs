@@ -26,6 +26,8 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Published pricing removed 2026-12-11; pricing is scoped on a call.
+      { source: "/pricing", destination: "/contact", permanent: false },
       // Framer blog posts → closest current equivalent (recapture AI citations)
       {
         source: "/blog/optimizing-for-ai-search-practical-first-steps-for-your-saas-company",

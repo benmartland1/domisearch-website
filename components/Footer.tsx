@@ -54,7 +54,6 @@ export function Footer({ note }: { note?: string }) {
         <div className="ds-footer-links">
           <strong>Company</strong>
           <Link href="/about">About</Link>
-          <Link href="/pricing">Pricing</Link>
           <Link href="/blog">Blog</Link>
           <Link href="/careers">Careers</Link>
           <Link href="/contact">Contact</Link>

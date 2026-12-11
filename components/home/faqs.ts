@@ -1,9 +1,7 @@
-import { AEO_PRICING, aeoUpfrontSaving, gbp } from "@/lib/pricing";
 
 /*
  * The homepage FAQ, as approved in the design. Rendered on the page and
- * published as FAQPage schema, so the two can never drift. The price answer
- * reads from lib/pricing.ts, the only source of the programme's price.
+ * published as FAQPage schema, so the two can never drift.
  */
 export const homeFaqs = [
   {
@@ -33,7 +31,8 @@ export const homeFaqs = [
   },
   {
     question: "What does the programme cost?",
-    answer: `The programme is ${gbp(AEO_PRICING.monthly)} per month with a ${AEO_PRICING.minimumMonths === 3 ? "three" : AEO_PRICING.minimumMonths}-month minimum term (${AEO_PRICING.recommendedMonths === 6 ? "six" : AEO_PRICING.recommendedMonths} recommended), then rolling monthly. Alternatively, the first ${AEO_PRICING.upfrontMonths === 3 ? "three" : AEO_PRICING.upfrontMonths} months are ${gbp(AEO_PRICING.upfront)} paid upfront, saving ${gbp(aeoUpfrontSaving)}. There are no setup fees. Google Ads management is quoted separately.`,
+    answer:
+      "Pricing depends on your business, the services and markets in scope and how competitive your territory is, so we scope it on the free call rather than publish a fixed figure. There are no setup fees.",
   },
   {
     question: "How quickly could we see results?",

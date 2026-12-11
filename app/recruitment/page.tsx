@@ -153,9 +153,7 @@ const TESTIMONIALS = [
 
 /**
  * One programme, sold on territory rather than deliverable volume. The scarce
- * thing is the exclusivity slot, so it sits right under the price. The price
- * and the monthly or upfront billing options are the same on every vertical,
- * so they live in PricingCard rather than here.
+ * thing is the exclusivity slot. No price is published; it is scoped on a call.
  */
 const PLAN: PricingPlan = {
   name: "AI Search for Recruitment",
@@ -893,7 +891,7 @@ export default function RecruitmentPage() {
           is inverted to the footer/Taxd palette. It gives the page a rhythm
           break and makes the commercial section read as a destination. The
           cards stay light so they lift off the dark ground. */}
-      <section id="pricing" className="bg-[color:var(--color-ink)] text-[color:var(--color-paper)]">
+      <section id="programme" className="bg-[color:var(--color-ink)] text-[color:var(--color-paper)]">
         {/* One container for every block below — header, proof box, cards,
             engine panel, guarantee and footnote all share these edges.
             1100px: wide enough for two comfortable cards, narrow enough
@@ -901,7 +899,7 @@ export default function RecruitmentPage() {
         <div className="mx-auto max-w-[68.75rem] px-5 py-7 sm:px-6 sm:py-28">
           <span className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.2em] text-[color:var(--color-domigreen)]">
             <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--color-domigreen)]" />
-            Pricing
+            The programme
           </span>
           <h2 className="mt-5 max-w-3xl text-balance text-[clamp(1.65rem,4.2vw,3rem)] font-medium leading-[1.06] tracking-[-0.035em] text-[color:var(--color-paper)]">
             One programme. One goal.{" "}
@@ -909,7 +907,7 @@ export default function RecruitmentPage() {
           </h2>
 
           {/* Buyer maths, promoted out of body copy into a stat block so the
-              price is read against the value of one placement. */}
+              programme is read against the value of one placement. */}
           <div className="mt-10 sm:mt-16 grid gap-3 rounded-[1.5rem] border border-[color:var(--color-domigreen)]/25 bg-[color:var(--color-domigreen)]/[0.07] p-5 sm:grid-cols-[auto_1fr] sm:items-center sm:gap-8 sm:p-8">
             <div>
               <div className="text-[clamp(2rem,5vw,2.9rem)] font-bold leading-none tracking-[-0.04em] text-[color:var(--color-domigreen)]">
