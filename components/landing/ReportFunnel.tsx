@@ -1,5 +1,6 @@
 "use client";
 
+import { ProgressButton, holdDone, type ProgressState } from "@/components/ProgressButton";
 import {
   createContext,
   useContext,
@@ -37,7 +38,7 @@ export function ReportFunnelProvider({ children }: { children: React.ReactNode }
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
-  const [sending, setSending] = useState(false);
+  const [sending, setSending] = useState<ProgressState>("idle");
   const [error, setError] = useState<string | null>(null);
 
   const start = useCallback((d: string) => {
@@ -85,7 +86,7 @@ export function ReportFunnelProvider({ children }: { children: React.ReactNode }
   async function submitEmail(e: FormEvent) {
     e.preventDefault();
     setError(null);
-    setSending(true);
+    setSending("sending");
     try {
       const res = await fetch("/api/report-request", {
         method: "POST",
@@ -103,11 +104,13 @@ export function ReportFunnelProvider({ children }: { children: React.ReactNode }
       }
       // Meta conversion signal: a real lead (domain + email captured).
       trackMeta("Lead", { content_name: "AI Visibility Report" });
+      setSending("done");
+      await holdDone();
       setStep("booking");
+      setSending("idle");
     } catch (err) {
       setError(err instanceof Error ? err.message : "Unknown error");
-    } finally {
-      setSending(false);
+      setSending("idle");
     }
   }
 
@@ -196,14 +199,15 @@ export function ReportFunnelProvider({ children }: { children: React.ReactNode }
                       className="w-full rounded-xl border border-black/15 bg-white px-4 py-3.5 text-base text-[color:var(--color-ink)] outline-none transition-colors placeholder:text-black/35 focus:border-[color:var(--color-pine)]"
                     />
                   </div>
-                  <button
-                    type="submit"
-                    disabled={sending}
-                    className="flex w-full items-center justify-center gap-2 rounded-xl bg-[color:var(--color-pine)] px-6 py-3.5 text-base font-semibold text-[color:var(--color-paper)] transition-opacity hover:opacity-90 disabled:opacity-60"
+                  <ProgressButton
+                    state={sending}
+                    className="flex w-full items-center justify-center gap-2 rounded-xl bg-[color:var(--color-pine)] px-6 py-3.5 text-base font-semibold text-[color:var(--color-paper)] transition-opacity hover:opacity-90"
+                    sendingLabel="Sending…"
+                    doneLabel="Report requested"
                   >
-                    {sending ? "Sending…" : "Send My Free Report"}
+                    Send My Free Report
                     <span aria-hidden>→</span>
-                  </button>
+                  </ProgressButton>
                 </form>
 
                 {error && <p className="mt-3 text-sm text-red-600">{error}</p>}

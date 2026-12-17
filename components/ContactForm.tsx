@@ -2,8 +2,9 @@
 
 import { useState } from "react";
 import { ArrowRight } from "@/components/Icons";
+import { ProgressButton, holdDone } from "@/components/ProgressButton";
 
-type Status = "idle" | "sending" | "success" | "error";
+type Status = "idle" | "sending" | "done" | "success" | "error";
 
 export function ContactForm() {
   const [status, setStatus] = useState<Status>("idle");
@@ -31,6 +32,8 @@ export function ContactForm() {
         const body = await res.json().catch(() => ({}));
         throw new Error(body?.error ?? "Something went wrong. Please email hi@domisearch.com.");
       }
+      setStatus("done");
+      await holdDone();
       setStatus("success");
       form.reset();
     } catch (err) {
@@ -81,10 +84,15 @@ export function ContactForm() {
         <p className="text-xs text-[color:var(--color-muted)]">
           We'll only use your details to reply. No list, no spam.
         </p>
-        <button type="submit" className="btn btn-primary" disabled={status === "sending"}>
-          {status === "sending" ? "Sending…" : "Send message"}
+        <ProgressButton
+          state={status === "sending" || status === "done" ? status : "idle"}
+          className="btn btn-primary"
+          sendingLabel="Sending…"
+          doneLabel="Sent"
+        >
+          Send message
           <span aria-hidden><ArrowRight /></span>
-        </button>
+        </ProgressButton>
       </div>
 
       {status === "error" && (

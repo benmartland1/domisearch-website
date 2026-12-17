@@ -167,15 +167,18 @@ export function SectorsMenu({ label, tone }: { label: string; tone: Tone }) {
         <Chevron open={open} />
       </button>
 
+      {/* Grows out of the button: scaled from the top centre, which sits
+          directly under the trigger, then the items settle in one by one. */}
       <div
         id="sectors-menu"
-        className={`absolute left-1/2 top-full z-50 -translate-x-1/2 pt-4 transition-[opacity,translate,visibility] duration-200 ease-out ${
-          open ? "visible translate-y-0 opacity-100" : "invisible -translate-y-1 opacity-0"
+        data-open={open ? "true" : undefined}
+        className={`sectors-menu absolute left-1/2 top-full z-50 -translate-x-1/2 pt-3 transition-[visibility] ${
+          open ? "visible duration-0" : "invisible duration-200"
         }`}
       >
-        <ul className={`w-72 rounded-2xl p-2 ${t.panel}`}>
-          {site.sectors.map((sector) => (
-            <li key={sector.href}>
+        <ul className={`sectors-panel w-72 rounded-2xl p-2 ${t.panel}`}>
+          {site.sectors.map((sector, i) => (
+            <li key={sector.href} style={{ "--i": i } as React.CSSProperties}>
               <SectorLink
                 sector={sector}
                 onClick={() => setOpen(false)}
