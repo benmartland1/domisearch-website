@@ -4,6 +4,7 @@ import type { CSSProperties } from "react";
 import { site } from "@/lib/site";
 import type { TrustpilotReview } from "@/lib/trustpilot";
 import { homeFaqs } from "./faqs";
+import { MagneticCta } from "./MagneticCta";
 import { ReviewsCarousel } from "./ReviewsCarousel";
 import { Ticker } from "./Ticker";
 import { ArrowDownWobble, ArrowHook, ArrowSwoop, Note } from "./Note";
@@ -101,9 +102,9 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
                   answer.
                 </p>
                 <div className="ds-actions ds-hero-fade" style={{ "--d": "1050ms" } as CSSProperties}>
-                  <ExternalLink className="ds-button" href={site.calendly}>
-                    Book a call <Arrow />
-                  </ExternalLink>
+                  <MagneticCta className="ds-button" href={site.calendly}>
+                    <span>Book a call</span> <Arrow />
+                  </MagneticCta>
                 </div>
                 <p className="ds-hero-note ds-hero-fade" style={{ "--d": "1150ms" } as CSSProperties}>
                   Free 30-minute call. We’ll show you where you appear in AI answers.
@@ -415,9 +416,9 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
               <a className="ds-text-link" href="/methodology">
                 How our research works <span className="ds-icon" aria-hidden="true"><ArrowUpRight /></span>
               </a>
-              <ExternalLink className="ds-button" href={site.calendly}>
-                Book a call <Arrow />
-              </ExternalLink>
+              <MagneticCta className="ds-button" href={site.calendly}>
+                <span>Book a call</span> <Arrow />
+              </MagneticCta>
             </div>
           </div>
         </section>
