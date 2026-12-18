@@ -168,6 +168,8 @@ export function BookingWidget() {
   const [open, setOpen] = useState(false);
   const [mounted, setMounted] = useState(false); // panel exists in the DOM
   const [embed, setEmbed] = useState<EmbedState>("idle");
+  /** True once the skeleton has finished handing over to the live calendar. */
+  const [handedOff, setHandedOff] = useState(false);
   const [stickyBar, setStickyBar] = useState(false);
   /** Below 640px the panel is a full-screen modal; above, an anchored panel. */
   const [small, setSmall] = useState(false);
@@ -397,10 +399,8 @@ export function BookingWidget() {
           </div>
 
           <div className="relative min-h-0 flex-1 bg-[color:var(--color-paper)]">
-            {embed !== "ready" && embed !== "failed" ? (
-              <p className="absolute inset-x-0 top-10 text-center text-[13px] text-[color:var(--color-ink-3)]" role="status">
-                Loading live availability…
-              </p>
+            {!handedOff && embed !== "failed" ? (
+              <BookingSkeleton handingOff={embed === "ready"} />
             ) : null}
             {embed === "failed" ? (
               <div className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-4 bg-[color:var(--color-paper)] px-6 text-center" role="alert">
@@ -418,7 +418,14 @@ export function BookingWidget() {
               </div>
             ) : null}
             {/* Calendly writes its iframe in here. */}
-            <div ref={embedRef} className="booking-embed absolute inset-0" />
+            <div
+              ref={embedRef}
+              data-state={handedOff ? "shown" : embed}
+              onAnimationEnd={(e) => {
+                if (e.target === e.currentTarget) setHandedOff(true);
+              }}
+              className="booking-embed absolute inset-0"
+            />
           </div>
 
           <div className="border-t border-[color:var(--color-line)] px-5 py-2.5 text-center text-[12px] text-[color:var(--color-ink-3)]" style={{ paddingBottom: "max(0.625rem, env(safe-area-inset-bottom))" }}>
@@ -431,6 +438,44 @@ export function BookingWidget() {
           {small ? <span tabIndex={0} data-sentinel aria-hidden onFocus={() => focusEdge("first")} /> : null}
         </div>
       ) : null}
+    </div>
+  );
+}
+
+/**
+ * Stand-in for Calendly's month view while it loads. When the calendar is
+ * ready, one last shimmer sweeps across and the real calendar is revealed
+ * behind its leading edge (the matching mask lives on .booking-embed).
+ */
+/** Weekday-ish cells in the second half of the month, as a calendar usually looks. */
+const OPEN_DAYS = new Set([15, 16, 17, 18, 21, 22, 23, 24, 25, 28, 29, 30]);
+
+function BookingSkeleton({ handingOff }: { handingOff: boolean }) {
+  return (
+    <div className="booking-skeleton absolute inset-0" data-handoff={handingOff ? "true" : undefined}>
+      <span className="sr-only" role="status">
+        Loading live availability…
+      </span>
+      {/* Mirrors Calendly's narrow month view: title, month switcher, weekday
+          row, date circles (tinted where days are typically open), time zone. */}
+      <div aria-hidden className="mx-auto flex h-full max-w-[300px] flex-col px-4 pt-6">
+        <i className="sk h-4 w-28 self-center" />
+        <div className="mt-8 flex items-center justify-center gap-6">
+          <i className="sk round h-6 w-6" />
+          <i className="sk h-3.5 w-28" />
+          <i className="sk round h-6 w-6" />
+        </div>
+        <div className="mt-6 grid grid-cols-7 justify-items-center gap-y-[3px]">
+          {Array.from({ length: 7 }, (_, i) => (
+            <i key={`d${i}`} className="sk mb-3 h-2.5 w-6" />
+          ))}
+          {Array.from({ length: 31 }, (_, i) => (
+            <i key={i} className={`sk round h-9 w-9 ${OPEN_DAYS.has(i) ? "sk-strong" : "sk-faint"}`} />
+          ))}
+        </div>
+        <i className="sk mt-7 h-3 w-20" />
+        <i className="sk mt-3 h-3.5 w-48" />
+      </div>
     </div>
   );
 }

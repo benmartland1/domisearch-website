@@ -2,8 +2,9 @@
 
 import { useState } from "react";
 import { ArrowRight } from "@/components/Icons";
+import { ProgressButton, holdDone } from "@/components/ProgressButton";
 
-type Status = "idle" | "sending" | "success" | "error";
+type Status = "idle" | "sending" | "done" | "success" | "error";
 
 export function NewsletterForm() {
   const [status, setStatus] = useState<Status>("idle");
@@ -31,6 +32,8 @@ export function NewsletterForm() {
         const body = await res.json().catch(() => ({}));
         throw new Error(body?.error ?? "Something went wrong. Please try again.");
       }
+      setStatus("done");
+      await holdDone();
       setStatus("success");
       form.reset();
     } catch (err) {
@@ -80,14 +83,15 @@ export function NewsletterForm() {
                 placeholder="you@company.com"
                 className="flex-1 rounded-[2px] border border-[#b7c0b5] bg-white px-4 py-3 text-base text-[color:var(--color-ink)] outline-none transition-colors placeholder:text-[#7c867f] focus:border-[color:var(--color-ink)]"
               />
-              <button
-                type="submit"
+              <ProgressButton
+                state={status === "sending" || status === "done" ? status : "idle"}
                 className="ds-button ds-button-green justify-center"
-                disabled={status === "sending"}
+                sendingLabel="Subscribing…"
+                doneLabel="You're in"
               >
-                {status === "sending" ? "Subscribing…" : "Subscribe"}
+                Subscribe
                 <span aria-hidden><ArrowRight /></span>
-              </button>
+              </ProgressButton>
             </form>
           )}
 

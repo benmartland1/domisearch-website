@@ -1182,6 +1182,15 @@
 .ds-site .ds-aeo-method-link{margin-top:18px}
 @media(max-width:700px){.ds-site .ds-journey-cta-actions{flex-direction:column-reverse;align-items:flex-start}}
 
+/* Magnetic homepage CTAs (MagneticCta.tsx): the button leans toward the cursor,
+   its label and arrow lean further. `translate` composes with the hover lift. */
+.ds-site .ds-magnetic{--mx:0px;--my:0px;translate:var(--mx) var(--my);transition:background .18s,transform .18s,translate .55s cubic-bezier(.34,1.56,.64,1)}
+.ds-site .ds-magnetic>*{translate:calc(var(--mx)*.55) calc(var(--my)*.55);transition:translate .55s cubic-bezier(.34,1.56,.64,1)}
+.ds-site .ds-magnetic>.ds-arrow{translate:calc(var(--mx)*.9) calc(var(--my)*.9)}
+.ds-site .ds-magnetic[data-magnet]{transition:background .18s,transform .18s,translate .16s ease-out}
+.ds-site .ds-magnetic[data-magnet]>*{transition:translate .16s ease-out}
+@media(prefers-reduced-motion:reduce){.ds-site .ds-magnetic,.ds-site .ds-magnetic>*{translate:none;transition:none}}
+
 /* ===== /visibility-audit. Built on the .ds-aeo hero and .ds-method facts and
    stages. The sample report is a FICTIONAL example and is labelled as one in
    three places (bar, table caption, footer); keep all three. ===== */

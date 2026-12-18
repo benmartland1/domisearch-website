@@ -986,6 +986,89 @@ body:has(.ds-site) {
   border: 0;
 }
 
+/* Skeleton handoff: the calendar stays invisible until Calendly reports it is
+   ready, then a soft-edged wipe reveals it left to right while the skeleton is
+   wiped away by the inverse mask, so one edge swaps one for the other. */
+.booking-embed:not([data-state="ready"]):not([data-state="shown"]) { opacity: 0; }
+.booking-embed[data-state="ready"],
+.booking-skeleton[data-handoff] {
+  -webkit-mask-size: 250% 100%;
+  mask-size: 250% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  animation: booking-wipe 0.75s cubic-bezier(0.65, 0, 0.35, 1) both;
+}
+.booking-embed[data-state="ready"] {
+  -webkit-mask-image: linear-gradient(90deg, #000 40%, transparent 60%);
+  mask-image: linear-gradient(90deg, #000 40%, transparent 60%);
+}
+.booking-skeleton[data-handoff] {
+  -webkit-mask-image: linear-gradient(90deg, transparent 40%, #000 60%);
+  mask-image: linear-gradient(90deg, transparent 40%, #000 60%);
+}
+@keyframes booking-wipe {
+  from { -webkit-mask-position: 100% 0; mask-position: 100% 0; }
+  to { -webkit-mask-position: 0 0; mask-position: 0 0; }
+}
+.booking-skeleton .sk {
+  display: block;
+  border-radius: 4px;
+  background: color-mix(in oklab, var(--color-ink) 7%, transparent);
+}
+.booking-skeleton .sk.round { border-radius: 9999px; }
+.booking-skeleton .sk-faint { background: transparent; box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--color-ink) 6%, transparent); }
+.booking-skeleton .sk-strong { background: color-mix(in oklab, var(--color-pine) 11%, transparent); }
+/* One shimmer band travels across the whole skeleton, not each block. */
+.booking-skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.75) 50%, transparent 70%) no-repeat;
+  background-size: 60% 100%;
+  animation: booking-shimmer 1.4s ease-in-out infinite;
+}
+@keyframes booking-shimmer {
+  from { background-position: -150% 0; }
+  to { background-position: 250% 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .booking-embed[data-state="ready"] { animation: none; -webkit-mask-image: none; mask-image: none; }
+  .booking-skeleton[data-handoff] { display: none; }
+  .booking-skeleton::after { animation: none; display: none; }
+}
+
+/* -------------------------------------------------------------------------- */
+/* Sectors dropdown (components/SectorsMenu.tsx): grows out of its button      */
+/* -------------------------------------------------------------------------- */
+.sectors-panel {
+  transform-origin: 50% 0;
+  opacity: 0;
+  scale: 0.9 0.82;
+  translate: 0 -6px;
+  transition: opacity 0.14s ease-in, scale 0.16s ease-in, translate 0.16s ease-in;
+}
+.sectors-menu[data-open] .sectors-panel {
+  opacity: 1;
+  scale: 1;
+  translate: 0 0;
+  transition: opacity 0.18s ease-out, scale 0.34s cubic-bezier(0.22, 1.25, 0.36, 1), translate 0.34s cubic-bezier(0.22, 1.25, 0.36, 1);
+}
+.sectors-panel > li {
+  opacity: 0;
+  translate: 0 -4px;
+  transition: opacity 0.1s, translate 0.1s;
+}
+.sectors-menu[data-open] .sectors-panel > li {
+  opacity: 1;
+  translate: 0 0;
+  transition: opacity 0.22s ease-out, translate 0.28s ease-out;
+  transition-delay: calc(0.06s + var(--i, 0) * 0.035s);
+}
+@media (prefers-reduced-motion: reduce) {
+  .sectors-panel, .sectors-panel > li { scale: 1; translate: 0 0; transition-property: opacity; }
+}
+
 /* ---- Handwritten annotation (dark landing pages) ----
    Same Caveat face as the homepage margin notes, unscoped from .ds-site. */
 @font-face {
@@ -1000,6 +1083,64 @@ body:has(.ds-site) {
   font-weight: 500;
   line-height: 1.05;
   letter-spacing: 0.01em;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Submit buttons that become their own progress bar (ProgressButton.tsx)      */
+/* -------------------------------------------------------------------------- */
+.progress-button { position: relative; overflow: hidden; isolation: isolate; }
+.progress-button[data-state="sending"], .progress-button[data-state="done"] { cursor: progress; }
+.progress-button-fill {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  transform-origin: 0 50%;
+  scale: 0 1;
+  background: color-mix(in oklab, currentColor 24%, transparent);
+  transition: scale 0.45s cubic-bezier(0.65, 0, 0.35, 1);
+}
+/* Creeps most of the way while the request is out, then snaps to full. */
+.progress-button[data-state="sending"] .progress-button-fill {
+  scale: 0.86 1;
+  transition: scale 2.6s cubic-bezier(0.08, 0.7, 0.2, 1);
+}
+.progress-button[data-state="done"] .progress-button-fill {
+  scale: 1 1;
+  transition: scale 0.28s ease-out;
+}
+.progress-button-label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: inherit;
+  white-space: nowrap;
+  transition: opacity 0.18s, translate 0.25s;
+}
+.progress-button-status {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45em;
+  white-space: nowrap;
+  opacity: 0;
+  translate: 0 0.6em;
+  transition: opacity 0.18s, translate 0.25s;
+  pointer-events: none;
+}
+.progress-button:not([data-state="idle"]) .progress-button-label { opacity: 0; translate: 0 -0.6em; }
+.progress-button:not([data-state="idle"]) .progress-button-status { opacity: 1; translate: 0 0; }
+.progress-button-tick {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: progress-tick 0.35s 0.15s ease-out forwards;
+}
+@keyframes progress-tick { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .progress-button-fill, .progress-button-label, .progress-button-status { transition: none !important; }
+  .progress-button-label, .progress-button-status { translate: 0 0 !important; }
+  .progress-button-tick { animation: none; stroke-dashoffset: 0; }
 }
 
 /* ====================================================================== */
