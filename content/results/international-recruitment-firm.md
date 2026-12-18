@@ -37,3 +37,5 @@ Four tracked questions with no recorded presence at baseline later showed appear
 ### The wider picture
 
 Across every tracked question, including those that named the firm, it recorded **799 brand mentions** and **338 website citations** in AI answers over the same 30 days.
+
+To see what we’d look at first for your firm, read [what an AI search visibility audit includes](/visibility-audit). If most of your work comes through referrals, we’ve also covered [whether AI search is worth it for a referral-led agency](/blog/ai-search-recruitment-referrals).

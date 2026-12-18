@@ -10,6 +10,7 @@ import {
   getReadingTime,
   getRelatedPosts,
   resolveFaqs,
+  type Post,
   type PostAuthor,
 } from "@/lib/posts";
 import { getAuthor } from "@/lib/authors";
@@ -40,6 +41,20 @@ export async function generateStaticParams() {
  * the fields Sanity has no value for, so a half-filled author document cannot
  * strip `sameAs` or the role out of the structured data.
  */
+
+/**
+ * The main image's URL. A post waiting for sign-off (lib/preview-posts.ts)
+ * carries its image as a file in /public until it is published, when the
+ * publish script uploads it to Sanity.
+ */
+function mainImageUrl(post: Pick<Post, "mainImage">, size: "og" | "hero"): string | undefined {
+  const image = post.mainImage;
+  if (!image) return undefined;
+  if (image.previewSrc) return size === "og" ? `${site.url}${image.previewSrc}` : image.previewSrc;
+  if (!image.asset) return undefined;
+  return size === "og" ? ogImageUrl(image as never) : urlForImage(image as never).width(1400).url();
+}
+
 function resolveAuthor(sanityAuthor: PostAuthor | undefined) {
   const fallback = getAuthor(sanityAuthor?.name ?? "DomiSearch Team");
   const image = sanityAuthor?.image?.asset
@@ -70,7 +85,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const socialTitle = post.seo?.ogTitle ?? title;
   const socialDescription = post.seo?.ogDescription ?? description;
   const url = `/blog/${post.slug}`;
-  const image = ogImageUrl(post.mainImage as never);
+  const image = mainImageUrl(post, "og");
   const imageAlt = post.mainImage?.alt ?? post.title;
 
   return {
@@ -117,12 +132,12 @@ export default async function BlogPostPage({ params }: Props) {
   // unpublished post is simply not found.
   if (!post) notFound();
 
-  const related = await getRelatedPosts(post.slug);
+  const related = await getRelatedPosts(post);
   const headings = extractHeadings(post.body);
   const author = resolveAuthor(post.author);
   const faqs = resolveFaqs(post);
   const tags = post.tags ?? [];
-  const hasImage = Boolean(post.mainImage?.asset);
+  const hasImage = Boolean(post.mainImage?.asset || post.mainImage?.previewSrc);
 
   return (
     <>
@@ -135,7 +150,7 @@ export default async function BlogPostPage({ params }: Props) {
             slug: post.slug,
             date: post.publishedAt,
             modified: post._updatedAt,
-            image: ogImageUrl(post.mainImage as never),
+            image: mainImageUrl(post, "og"),
             section: post.pillarTopic,
             author: {
               name: author.name,
@@ -218,7 +233,7 @@ export default async function BlogPostPage({ params }: Props) {
           {hasImage && (
             <ScrollReveal delay={160} className="hidden lg:block">
               <Image
-                src={urlForImage(post.mainImage as never).width(1400).url()}
+                src={mainImageUrl(post, "hero") ?? ""}
                 alt={post.mainImage?.alt ?? post.title}
                 width={1400}
                 height={788}
@@ -246,6 +261,20 @@ export default async function BlogPostPage({ params }: Props) {
           )}
 
           <article className="min-w-0">
+            {/* The sidebar is desktop-only, so longer posts get the same list
+                as a collapsed panel on narrow screens. */}
+            {headings.length > 3 && (
+              <details className="toc-mobile lg:hidden">
+                <summary>On this page</summary>
+                <ol>
+                  {headings.map((h) => (
+                    <li key={h.slug}>
+                      <a href={`#${h.slug}`}>{h.text}</a>
+                    </li>
+                  ))}
+                </ol>
+              </details>
+            )}
             <div className="prose-paper">
               <TldrCard text={post.tldr} />
               <PortableTextBody value={post.body ?? []} />

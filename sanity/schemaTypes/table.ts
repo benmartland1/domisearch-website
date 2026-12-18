@@ -9,6 +9,9 @@ import { defineArrayMember, defineField, defineType } from "sanity";
  *
  * Stored as a header row plus body rows rather than a grid of cells, because
  * that is what the markup needs and it keeps the Studio UI comprehensible.
+ *
+ * Cells are plain text with two small conveniences, both handled by the
+ * renderer: [link text](/path-or-url) makes a link and **text** makes bold.
  */
 export const table = defineType({
   name: "table",
@@ -53,6 +56,34 @@ export const table = defineType({
         }),
       ],
       validation: (rule) => rule.required().min(1),
+    }),
+    defineField({
+      name: "numeric",
+      title: "Columns of numbers",
+      type: "boolean",
+      description: "Right-aligns every column after the first so the figures line up.",
+      initialValue: false,
+    }),
+    defineField({
+      name: "layout",
+      title: "On a phone",
+      type: "string",
+      description:
+        "Scroll keeps the grid and lets it slide sideways. Stacked turns each row into its own card, which suits tables with long sentences in the cells.",
+      options: {
+        list: [
+          { title: "Scroll sideways", value: "scroll" },
+          { title: "Stacked cards", value: "stacked" },
+        ],
+        layout: "radio",
+      },
+      initialValue: "scroll",
+    }),
+    defineField({
+      name: "note",
+      title: "Note",
+      type: "string",
+      description: "Optional small print under the table: source, sample or dates.",
     }),
   ],
   preview: {

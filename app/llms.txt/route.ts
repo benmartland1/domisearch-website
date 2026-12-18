@@ -31,6 +31,7 @@ export async function GET() {
   lines.push("");
   lines.push("## Services");
   lines.push(`- [AI Search Visibility (AEO)](${site.url}/services/aeo): Our primary service. Visibility baseline, buyer-question research, technical foundations, service-page improvements, content and daily tracking across ${site.platforms.join(", ")}, with monthly reporting.`);
+  lines.push(`- [AI search visibility audit](${site.url}/visibility-audit): What an audit covers, a fictional sample report for a recruitment firm, and what we check together on a free 30-minute discovery call.`);
   lines.push(`- [Google Ads Management](${site.url}/services/google-ads): A secondary service for existing clients and suitable inbound enquiries. Account restructure, creative, CRO and transparent reporting, run by a Google Partner.`);
   lines.push("");
   if (studies.length > 0) {

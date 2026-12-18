@@ -56,8 +56,8 @@ const nextConfig = {
       },
       // Framer service pages → new structure
       { source: "/aeo", destination: "/services/aeo", permanent: true },
-      { source: "/audit", destination: "/contact", permanent: true },
-      { source: "/visibility-audit", destination: "/contact", permanent: true },
+      // /visibility-audit is now a real page (app/visibility-audit).
+      { source: "/audit", destination: "/visibility-audit", permanent: true },
       { source: "/scorecard", destination: "/contact", permanent: true },
       { source: "/ecom", destination: "/services/google-ads", permanent: true },
       { source: "/ecom/thank-you", destination: "/", permanent: true },

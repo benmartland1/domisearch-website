@@ -1,0 +1,1114 @@
+{
+  "_id": "post-best-ai-visibility-tracking-tools",
+  "_type": "post",
+  "title": "The best AI visibility tracking tools compared",
+  "slug": {
+    "_type": "slug",
+    "current": "best-ai-visibility-tracking-tools"
+  },
+  "excerpt": "Searchable, Peec AI, Ahrefs Brand Radar and manual checks compared for UK teams. We use Searchable ourselves and tested two versions of one buyer question across 300 answers; the Peec AI and Ahrefs sections are based on their published documentation.",
+  "tldr": "For a team that needs to explain exactly what an AI assistant told a buyer, our pick is Searchable. We’d shortlist Peec AI if exporting a whole project’s conversations is a priority, and Ahrefs Brand Radar if you want to investigate a wider set of questions alongside the ones you’ve chosen to track.",
+  "mainImage": {
+    "_type": "image",
+    "previewSrc": "/blog-preview/best-ai-visibility-tracking-tools.jpg",
+    "alt": "Title card: The best AI visibility tracking tools compared. Beside it, the four options covered: Searchable, Peec AI, Ahrefs Brand Radar and manual tracking."
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k001",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k000",
+          "text": "We track AI answers every day at DomiSearch, so this comparison starts from the job the tool has to do for us: show what a buyer was told, on which platform, on which date, and which pages sat behind it.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "keyFacts",
+      "_key": "k002",
+      "items": [
+        {
+          "_type": "fact",
+          "_key": "k002i0",
+          "label": "We use Searchable at DomiSearch.",
+          "text": "We checked the saved answers and source pages for our own UK project. We assessed Peec AI and Ahrefs Brand Radar against their published documentation on 17 December 2026 and haven’t used either product ourselves."
+        },
+        {
+          "_type": "fact",
+          "_key": "k002i1",
+          "label": "The most useful test is simple.",
+          "text": "Pick a past date and ask to see the full answer, the question, the platform, the market and the pages behind it."
+        },
+        {
+          "_type": "fact",
+          "_key": "k002i2",
+          "label": "A manual check is a useful starting point.",
+          "text": "Save the original answer. Asking the same question tomorrow may produce a different result."
+        },
+        {
+          "_type": "fact",
+          "_key": "k002i3",
+          "label": "Check what you can take away.",
+          "text": "A chart, a list of domains and an export of the actual conversations answer different questions."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k004",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k003",
+          "text": "Which tool would we choose for each job?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k006",
+      "header": [
+        "Option",
+        "Best fit",
+        "What to check in a demo"
+      ],
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k007",
+          "cells": [
+            "Searchable",
+            "Reviewing the exact recommendation with a client or director.",
+            "Open a past answer, then find the source page that’s worth investigating."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k008",
+          "cells": [
+            "Peec AI",
+            "A team that wants to analyse saved conversations outside the dashboard.",
+            "Export the project’s chats and retrieve full source URLs for one question and model."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k009",
+          "cells": [
+            "Ahrefs Brand Radar",
+            "A search team exploring questions beyond its own tracking list.",
+            "Isolate your custom questions, select a market and open the underlying responses."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00a",
+          "cells": [
+            "Manual checks",
+            "Deciding whether a small set of questions is worth monitoring.",
+            "Ask a colleague to reconstruct last week’s result from what you saved."
+          ]
+        }
+      ],
+      "layout": "stacked",
+      "caption": "The best fit for Searchable, Peec AI, Ahrefs Brand Radar and manual checks, and what to check in a demo of each"
+    },
+    {
+      "_type": "block",
+      "_key": "k00c",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k00b",
+          "text": "How do the four options compare?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k00e",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k00d",
+          "text": "The table below separates what we’ve done ourselves from what each vendor documents. “Documented” means the vendor’s own help pages describe the feature and we have not tested it.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k00g",
+      "header": [
+        "What to compare",
+        "Searchable",
+        "Peec AI",
+        "Ahrefs Brand Radar",
+        "Manual checks"
+      ],
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k00h",
+          "cells": [
+            "How we assessed it",
+            "First-hand use",
+            "Published documentation",
+            "Published documentation",
+            "First-hand use"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00i",
+          "cells": [
+            "Open a full past answer",
+            "Yes. We opened dated answers for individual questions.",
+            "Documented. The last 100 chats for each question.",
+            "Documented. The AI responses report shows answers next to their questions.",
+            "Only the answers you saved at the time."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00j",
+          "cells": [
+            "See the pages behind an answer",
+            "Yes. Each answer is recorded with its sources.",
+            "Documented. Sources and citations are listed separately.",
+            "Documented. The API returns the links used for a response.",
+            "Only the links visible when you asked."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00k",
+          "cells": [
+            "Find answers that used your site without naming you",
+            "Yes. We did this for our own domain.",
+            "Not assessed",
+            "Not assessed",
+            "Only by opening every link yourself."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00l",
+          "cells": [
+            "Choose the market",
+            "Our project runs in the UK.",
+            "Documented. A country is set for each question.",
+            "Documented. A location is chosen for tracked questions.",
+            "State the market in the question."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00m",
+          "cells": [
+            "Take the data away",
+            "The response view has an export button. We retrieved records through the connected project.",
+            "Documented. A CSV of every chat in a project, and a URLs report in the API.",
+            "Documented. An API with the response, links, country and last update.",
+            "Copy and paste."
+          ]
+        }
+      ],
+      "caption": "Feature comparison of Searchable, Peec AI, Ahrefs Brand Radar and manual checks",
+      "note": "Searchable: first-hand use of our own UK project. Peec AI and Ahrefs Brand Radar: published documentation, checked 17 December 2026. Features and plans change, so confirm the details with each vendor."
+    },
+    {
+      "_type": "block",
+      "_key": "k00o",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k00n",
+          "text": "What did we check in Searchable?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k00q",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k00p",
+          "text": "We pulled 30 days of UK results for two questions that differ by just a few words. The first asked for the best AI search agency for recruitment firms. The second asked for the best AEO agency for the same audience.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k00s",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k00r",
+          "text": "AEO stands for answer engine optimisation. We use both descriptions for our work. We wanted to know whether the answers treated them as interchangeable.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "chart",
+      "_key": "k00t",
+      "variant": "bars",
+      "title": "Two wordings of one buyer question, five platforms",
+      "description": "Daily answers naming DomiSearch, out of 30 per platform for each wording. UK, 17 November to 16 December 2026.",
+      "series": [
+        "“Who’s the best AI search agency for recruitment firms?”",
+        "“Who’s the best AEO agency for recruitment firms?”"
+      ],
+      "max": 30,
+      "rows": [
+        {
+          "_type": "chartRow",
+          "_key": "k00tr0",
+          "label": "ChatGPT",
+          "values": [
+            30,
+            25
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k00tr1",
+          "label": "Perplexity",
+          "values": [
+            24,
+            24
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k00tr2",
+          "label": "Gemini",
+          "values": [
+            3,
+            15
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k00tr3",
+          "label": "Google AI Overviews",
+          "values": [
+            18,
+            23
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k00tr4",
+          "label": "Microsoft Copilot",
+          "values": [
+            11,
+            11
+          ]
+        }
+      ],
+      "footnote": "Source: DomiSearch’s own Searchable project. 300 answers in total: 30 days × 5 platforms × 2 questions."
+    },
+    {
+      "_type": "table",
+      "_key": "k00v",
+      "header": [
+        "Platform",
+        "“Who’s the best AI search agency for recruitment firms?”",
+        "“Who’s the best AEO agency for recruitment firms?”"
+      ],
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k00w",
+          "cells": [
+            "ChatGPT",
+            "30 of 30",
+            "25 of 30"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00x",
+          "cells": [
+            "Perplexity",
+            "24 of 30",
+            "24 of 30"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00y",
+          "cells": [
+            "Gemini",
+            "3 of 30",
+            "15 of 30"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00z",
+          "cells": [
+            "Google AI Overviews",
+            "18 of 30",
+            "23 of 30"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k010",
+          "cells": [
+            "Microsoft Copilot",
+            "11 of 30",
+            "11 of 30"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k011",
+          "cells": [
+            "**Answers naming DomiSearch**",
+            "**86 of 150**",
+            "**98 of 150**"
+          ]
+        }
+      ],
+      "numeric": true,
+      "caption": "Answers naming DomiSearch for two versions of a buyer question, by platform",
+      "note": "Each figure counts the daily answers naming DomiSearch between 17 November and 16 December 2026."
+    },
+    {
+      "_type": "block",
+      "_key": "k013",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k012",
+          "text": "We checked 300 answers altogether. On Gemini, the difference between the two versions was 12 mentions. On ChatGPT, the direction reversed.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k015",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k014",
+          "text": "If we’d chosen just one description of our service, we’d have come away with a different view of where we were visible. That’s why I’d take two versions of a real buyer question into any software demo.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01a",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k017",
+          "href": "/blog/ai-search-recruitment-agency-study"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k016",
+          "text": "These two questions are part of a larger piece of research. ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k018",
+          "text": "Our study of 1,500 AI answers",
+          "marks": [
+            "k017"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k019",
+          "text": " covers all ten questions we tracked over the same 30 days.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01c",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01b",
+          "text": "What could we verify about an individual answer?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01e",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01d",
+          "text": "We also tried a different check. We took a case where the tracker showed no brand mention and looked for our pages in the sources.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01m",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k01g",
+          "href": "/blog/aeo-for-recruitment-agencies"
+        },
+        {
+          "_type": "link",
+          "_key": "k01j",
+          "href": "/recruitment"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01f",
+          "text": "On 16 December, the UK ChatGPT answer to “What is AEO and should recruitment agencies invest in it?” had no mention of DomiSearch in the text. The recorded source list included both our ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k01h",
+          "text": "recruitment guide",
+          "marks": [
+            "k01g"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k01i",
+          "text": " and our ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k01k",
+          "text": "service page",
+          "marks": [
+            "k01j"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k01l",
+          "text": ".",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01o",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01n",
+          "text": "That is the example I’d ask a supplier to recreate in a demo. If a report only lets you open answers that mentioned you, you’ll miss opportunities to see which pages are already contributing to the discussion.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01s",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k01p",
+          "href": "https://www.searchable.com/features/aeo-insights/mentions-citations"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01q",
+          "text": "Searchable’s response view",
+          "marks": [
+            "k01p"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k01r",
+          "text": " shows the answer text alongside whether you were mentioned, whether you were cited, the sources and the date the response was collected. The interface includes an export button, and we retrieved individual records through the connected project. If your team needs a particular spreadsheet layout, ask to see a sample download with the fields you need.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01u",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01t",
+          "text": "When would Peec AI be a better fit?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01v",
+          "text": "A marketing team reporting across several countries may want to keep a copy of the underlying conversations and review them outside the platform. Peec has a particularly clear documented route for doing that.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k021",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k01y",
+          "href": "https://docs.peec.ai/understanding-chats"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01x",
+          "text": "Its ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k01z",
+          "text": "chat guide",
+          "marks": [
+            "k01y"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k020",
+          "text": " describes how to open the recent answers for a question, see which model produced each one and inspect the source URLs. It separates citations, which are referenced in the text of the response, from sources, the wider set of pages the model accessed. The models it gives as examples are ChatGPT, Claude and Gemini.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k026",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k023",
+          "href": "https://help.peec.ai/article/how-do-i-track-prompts-in-a-different-country"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k022",
+          "text": "You can ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k024",
+          "text": "set a country for each tracked question",
+          "marks": [
+            "k023"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k025",
+          "text": ". If you cover the UK and the US, set up the market versions separately and compare results within each country.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02b",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k028",
+          "href": "https://help.peec.ai/article/where-can-i-export-my-data-and-can-i-get-full-urls"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k027",
+          "text": "Peec’s ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k029",
+          "text": "export instructions",
+          "marks": [
+            "k028"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k02a",
+          "text": " cover a CSV of all project chats. For full URLs by question and model, the guide points to a separate URLs report in its API. I’d ask the person doing the analysis to demonstrate how they’d connect the two before committing.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02d",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02c",
+          "text": "When would Ahrefs Brand Radar be a better fit?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02f",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02e",
+          "text": "Sometimes the biggest limitation is the list of questions you chose. A recruitment marketer might track “executive search” and overlook the different ways a founder describes hiring a first sales director.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02k",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k02h",
+          "href": "https://help.ahrefs.com/en/articles/13192745-how-to-set-up-custom-prompts-to-track-brand-visibility-in-ai-assistants"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02g",
+          "text": "Ahrefs lets you explore an existing collection of AI responses and ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k02i",
+          "text": "track your own questions",
+          "marks": [
+            "k02h"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k02j",
+          "text": ". You can choose the location, the assistants and a daily, weekly or monthly schedule. The assistants listed include ChatGPT, Google AI Overviews, Google AI Mode, Perplexity, Gemini and Copilot.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02s",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k02m",
+          "href": "https://ahrefs.com/academy/how-to-use-brand-radar/ai-responses"
+        },
+        {
+          "_type": "link",
+          "_key": "k02p",
+          "href": "https://docs.ahrefs.com/en/api/reference/brand-radar/post-ai-responses"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02l",
+          "text": "The ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k02n",
+          "text": "AI responses report",
+          "marks": [
+            "k02m"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k02o",
+          "text": " lets you inspect what the answer said alongside the question. For teams building their own reports, the ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k02q",
+          "text": "API documentation",
+          "marks": [
+            "k02p"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k02r",
+          "text": " lists fields for the response, links, country and last update.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02u",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02t",
+          "text": "I’d ask to see a result for a specific past date as well as the latest update. Check which history and export options are available on the plan you’re evaluating.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02w",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02v",
+          "text": "What can you check yourself for free?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02y",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02x",
+          "text": "Take one genuine question from a sales call. Ask it in a fresh conversation, then repeat it using the alternative wording a different buyer might use. Save both answers, the date, the market you specified and any source links you can see.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k030",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02z",
+          "text": "Open the link beside the most important claim. If the answer says a firm has experience in your sector, can you find that work on the page? Mark the claim as unverified if you can’t.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k035",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k032",
+          "href": "/blog/why-chatgpt-recommends-competitors"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k031",
+          "text": "Repeat the exercise on another day. The point at which you start losing track of versions is a good time to trial a monitoring tool. If an answer recommends a competitor and you can’t see why, our guide to ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k033",
+          "text": "why ChatGPT recommends competitors",
+          "marks": [
+            "k032"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k034",
+          "text": " walks through the checks in order.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k037",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k036",
+          "text": "How should you compare the numbers?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k039",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k038",
+          "text": "Imagine ten answers. Your business appears in four, and the same exercise records 16 mentions across the suppliers you’re comparing, including your four.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "statGrid",
+      "_key": "k03a",
+      "items": [
+        {
+          "_type": "stat",
+          "_key": "k03ai0",
+          "value": "40%",
+          "label": "Answer visibility",
+          "note": "4 answers naming you ÷ 10 answers"
+        },
+        {
+          "_type": "stat",
+          "_key": "k03ai1",
+          "value": "25%",
+          "label": "Share of supplier mentions",
+          "note": "Your 4 mentions ÷ 16 mentions in total"
+        }
+      ],
+      "caption": "A worked example, not real data. The same ten answers produce both figures."
+    },
+    {
+      "_type": "block",
+      "_key": "k03f",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k03c",
+          "href": "/blog/how-to-measure-aeo-metrics-that-matter"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03b",
+          "text": "That example counts each supplier once per answer. Check the tool’s definition and competitor list before comparing it with another report. Our ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k03d",
+          "text": "guide to measuring AEO",
+          "marks": [
+            "k03c"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k03e",
+          "text": " covers how to connect visibility with enquiries.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k03k",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k03h",
+          "href": "/blog/aeo-agency-vs-consultant-vs-in-house"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03g",
+          "text": "A tool records what happened. Someone still has to read the answers, decide which page to change and check the result, which is a separate decision about ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k03i",
+          "text": "whether an agency, a consultant or your own team",
+          "marks": [
+            "k03h"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k03j",
+          "text": " should run the work.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "cta",
+      "_key": "k03l",
+      "eyebrow": "See it on a question your buyers ask",
+      "heading": "Bring one buyer question to a DomiSearch call.",
+      "text": "We’ll walk through the recommendation with you, open the sources and check the evidence behind it. The call takes 30 minutes and it’s free.",
+      "primaryLabel": "Book a free discovery call",
+      "primaryHref": "https://calendly.com/domisearch/discovery-call",
+      "secondaryLabel": "See what an AI search audit covers",
+      "secondaryHref": "/visibility-audit"
+    }
+  ],
+  "author": {
+    "_type": "reference",
+    "_ref": "author-ben-martland"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "category-aeo"
+  },
+  "tags": [
+    "Measurement",
+    "AI Search",
+    "AEO",
+    "Tools"
+  ],
+  "publishedAt": "2026-12-17T09:30:00.000Z",
+  "featured": false,
+  "pillarStatus": "standalone",
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "f0",
+      "question": "Did you test all three paid products on the same questions?",
+      "answer": "No. We compared the two supplier questions in our own Searchable project. The Peec AI and Ahrefs sections use the vendors’ published documentation, checked on 17 December 2026. We haven’t measured how closely their reported results match one another."
+    },
+    {
+      "_type": "faq",
+      "_key": "f1",
+      "question": "Does 100% visibility mean we were the first recommendation every time?",
+      "answer": "No. It means the business appeared in every answer in that sample. Read the individual responses to see who came first and whether the advice was favourable."
+    },
+    {
+      "_type": "faq",
+      "_key": "f2",
+      "question": "How many questions should we start with?",
+      "answer": "Pick one service and a handful of questions covering discovery, comparison and a specific concern buyers raise. Check that the answers would influence a decision before adding lots of variations."
+    },
+    {
+      "_type": "faq",
+      "_key": "f3",
+      "question": "Which AI platforms should a tracking tool cover?",
+      "answer": "The ones your buyers use, checked separately. In our own data the platforms behaved very differently on identical wording: over 30 days ChatGPT named DomiSearch in 30 of 30 answers to one question and Gemini named us in 3 of 30. Supported platforms change, so confirm the current list in each vendor’s documentation before you buy."
+    },
+    {
+      "_type": "faq",
+      "_key": "f4",
+      "question": "Can I use a screenshot instead of an export?",
+      "answer": "A screenshot can be enough to discuss one answer, provided it shows the date, question and platform. To compare several weeks or investigate individual source pages, keep the answer text and URLs as well."
+    },
+    {
+      "_type": "faq",
+      "_key": "f5",
+      "question": "Can these tools tell me how many people asked the same question?",
+      "answer": "A scheduled check tells you what the tool recorded when it ran a question. Ask how any demand estimate was produced before using it to forecast traffic or enquiries."
+    }
+  ],
+  "seo": {
+    "metaTitle": "AI Visibility Tracking Tools Compared for UK Teams",
+    "metaDescription": "Compare Searchable, Peec AI, Ahrefs Brand Radar and manual tracking. See how two versions of a buyer question performed across 300 UK answers.",
+    "ogTitle": "The best AI visibility tracking tools, compared by a team that uses one daily",
+    "ogDescription": "Searchable, Peec AI, Ahrefs Brand Radar and manual checks, plus what 300 answers to two near-identical questions showed us.",
+    "noIndex": false
+  }
+}

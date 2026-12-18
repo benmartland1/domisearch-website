@@ -1028,7 +1028,11 @@ The programme pays for itself if it wins you a single extra client a
             The programme is pure AI search, on a 3 month minimum term (6 months recommended) and
             rolling monthly after that, paid monthly or with the first 3 months upfront. Exclusivity
             means one firm per sub-sector, per region. AI visibility compounds, so we do not take clients for
-            a single month. Not ready to commit? We will run the visibility audit free on a call so you
+            a single month. Not ready to commit? We will run the{" "}
+            <a href="/visibility-audit" className="underline underline-offset-4 hover:text-[color:var(--color-paper)]">
+              visibility audit
+            </a>{" "}
+            free on a call so you
             can see where you stand first.
           </p>
         </div>

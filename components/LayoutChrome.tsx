@@ -27,6 +27,8 @@ const BARE_ROUTES = [
   "/services/aeo",
   // "Our approach" is built the same way as the AEO page.
   "/methodology",
+  // The audit page is built the same way as the AEO and approach pages.
+  "/visibility-audit",
   // Sanity Studio renders its own full-viewport UI.
   "/studio",
   // The onboarding questionnaire, served on onboarding.domisearch.com. It has

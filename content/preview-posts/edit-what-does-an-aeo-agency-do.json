@@ -1,0 +1,1314 @@
+{
+  "_id": "post-what-does-an-aeo-agency-do",
+  "_type": "post",
+  "author": {
+    "_ref": "author-ben-martland",
+    "_type": "reference"
+  },
+  "body": [
+    {
+      "_key": "k001",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k000",
+          "_type": "span",
+          "marks": [],
+          "text": "Key Facts"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k003",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k002",
+          "_type": "span",
+          "marks": [],
+          "text": "AEO delivery should connect your ideal buyers and services to a clear research and implementation plan."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k005",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k004",
+          "_type": "span",
+          "marks": [],
+          "text": "DomiSearch tracks agreed questions across ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k007",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k006",
+          "_type": "span",
+          "marks": [],
+          "text": "Our standard 90-day programme includes agreed website improvements and 36 new or refreshed content pieces."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k009",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k008",
+          "_type": "span",
+          "marks": [],
+          "text": "We track the agreed questions daily and review progress through monthly reporting and a strategy call."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k00b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k00a",
+          "_type": "span",
+          "marks": [],
+          "text": "AI recommendations and enquiry volumes cannot be guaranteed."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k00d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k00c",
+          "_type": "span",
+          "marks": [],
+          "text": "How AEO differs from a renamed SEO service"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k00f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k00e",
+          "_type": "span",
+          "marks": [],
+          "text": "A credible AEO service should show how it investigates and measures your presence in AI answers, then explain how those findings influence the work. Adding the term to an existing service page does not demonstrate that capability."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k00k",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k00g",
+          "_type": "span",
+          "marks": [],
+          "text": "There is substantial overlap with SEO. Accessible websites, useful content and clear business information remain important. Google’s "
+        },
+        {
+          "_key": "k00i",
+          "_type": "span",
+          "marks": [
+            "k00h"
+          ],
+          "text": "guidance on generative AI search"
+        },
+        {
+          "_key": "k00j",
+          "_type": "span",
+          "marks": [],
+          "text": " confirms that established SEO practices remain relevant to its AI features."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "k00h",
+          "_type": "link",
+          "href": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "k00m",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k00l",
+          "_type": "span",
+          "marks": [],
+          "text": "At DomiSearch, the focus is the questions your ideal clients could ask before choosing a provider. We examine who is being recommended and which sources are cited, then use that evidence to prioritise the work."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k00r",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k00n",
+          "_type": "span",
+          "marks": [],
+          "text": "For example, a recruitment firm might want to reach employers researching senior finance recruitment in a particular region. The starting point is that commercial priority, rather than a broad target to publish more articles."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k00t",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k00s",
+          "_type": "span",
+          "marks": [],
+          "text": "Six deliverables to look for in an AEO programme"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k00v",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k00u",
+          "_type": "span",
+          "marks": [],
+          "text": "1. An AI visibility and competitor baseline"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "k00x",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k00w",
+          "_type": "span",
+          "marks": [],
+          "text": "The agency should establish where your business appears today for a relevant set of buyer questions. That assessment should record the questions, platforms, dates, competitors and sources being monitored."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k00z",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k00y",
+          "_type": "span",
+          "marks": [],
+          "text": "At DomiSearch, we agree the programme’s tracked questions during onboarding and establish a baseline across ChatGPT, Gemini, Perplexity, Claude and Google AI Overviews. We include relevant questions that do not name your business so we can assess discovery as well as brand representation."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k011",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k010",
+          "_type": "span",
+          "marks": [],
+          "text": "This creates a measurable starting point. If visibility has never been tracked, the baseline is unknown until measured; it should not automatically be recorded as zero."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k013",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k012",
+          "_type": "span",
+          "marks": [],
+          "text": "2. An audit of your business information and technical foundations"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "k015",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k014",
+          "_type": "span",
+          "marks": [],
+          "text": "An entity audit examines how clearly your online presence explains who your business is, what it does and where it operates. That includes the consistency of your services, specialisms, locations and supporting evidence."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k017",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k016",
+          "_type": "span",
+          "marks": [],
+          "text": "The technical review should identify relevant issues affecting access, indexing and the availability of important content. Recommendations should be prioritised against the actual website, with clear implementation responsibilities."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k019",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k018",
+          "_type": "span",
+          "marks": [],
+          "text": "DomiSearch audits these foundations and agrees the improvements to deliver. Existing SEO audits and planned website changes can inform that work, helping us coordinate with your team or other providers."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k01b",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01a",
+          "_type": "span",
+          "marks": [],
+          "text": "3. Improvements to existing pages and a targeted content plan"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "k01d",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01c",
+          "_type": "span",
+          "marks": [],
+          "text": "A useful content plan explains which existing pages need improving and where new material would help buyers. It should connect each priority to your services, audience and the gaps identified in the research."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k01f",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01e",
+          "_type": "span",
+          "marks": [],
+          "text": "DomiSearch’s standard 90-day programme includes 36 new or refreshed content pieces alongside agreed website improvements. The mix is confirmed after the audit and can include practical guides, explanations of your services, specialist content and evidence-backed case studies."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k01h",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01g",
+          "_type": "span",
+          "marks": [],
+          "text": "We improve clarity, structure and usefulness so visitors can understand the answer and your expertise. Your team contributes specialist knowledge and approves content before publication."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k01j",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01i",
+          "_type": "span",
+          "marks": [],
+          "text": "The goal is useful coverage of genuine buyer needs. A content target should not become a reason to create near-duplicate pages for every variation of the same question."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k01l",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01k",
+          "_type": "span",
+          "marks": [],
+          "text": "4. Appropriate structured data and validation"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "k01n",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01m",
+          "_type": "span",
+          "marks": [],
+          "text": "Structured data describes information on a page in a machine-readable format. Where it is appropriate, an agency should implement or correct it, validate the markup and ensure it matches the visible content."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k01p",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01o",
+          "_type": "span",
+          "marks": [],
+          "text": "DomiSearch includes relevant structured-data work within the agreed technical scope. The types used depend on the business, the page and the information genuinely present."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k01r",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01q",
+          "_type": "span",
+          "marks": [],
+          "text": "Schema is not a universal route into AI answers. Google explicitly says no special schema markup is required for its generative AI search features. A validation result checks the markup; it does not prove that an AI platform will recommend your business."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k01t",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01s",
+          "_type": "span",
+          "marks": [],
+          "text": "5. A credibility and cited-source strategy"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "k01v",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01u",
+          "_type": "span",
+          "marks": [],
+          "text": "The agency should review the sources referenced in relevant AI answers and assess how your business’s expertise is represented online. This can reveal useful gaps in your website evidence, business profiles or wider coverage."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k01x",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01w",
+          "_type": "span",
+          "marks": [],
+          "text": "For DomiSearch, this includes presenting relevant case studies, testimonials, client or placement examples and consistent business information. We use the sources appearing in tracked answers to inform further investigation and priorities."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k01z",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k01y",
+          "_type": "span",
+          "marks": [],
+          "text": "Original research or digital PR can be relevant, but neither should be implied as a standard deliverable unless it is included in the proposal. Any outreach, research production or third-party placement work needs a defined scope, budget and owner."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k021",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k020",
+          "_type": "span",
+          "marks": [],
+          "text": "An answer citing a particular publication does not prove that obtaining a mention there will produce the same result for your business."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k023",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k022",
+          "_type": "span",
+          "marks": [],
+          "text": "6. Ongoing tracking and decisions based on the findings"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "k025",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k024",
+          "_type": "span",
+          "marks": [],
+          "text": "The agency should monitor the agreed questions consistently, explain changes and use the findings to refine the work. One screenshot is an observation rather than a complete performance assessment."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k027",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k026",
+          "_type": "span",
+          "marks": [],
+          "text": "DomiSearch tracks the agreed buyer questions daily and provides monthly reporting and a strategy call. We review visibility, competitor appearances, cited sources and how your business is described, alongside completed work and the next priorities."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k02c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k028",
+          "_type": "span",
+          "marks": [],
+          "text": "Where measurement is available, we also review identifiable AI referral traffic and relevant enquiries. Reporting should make clear that visibility figures describe the monitored questions and platforms, not every AI conversation. Our guide to "
+        },
+        {
+          "_key": "k02a",
+          "_type": "span",
+          "marks": [
+            "k029"
+          ],
+          "text": "measuring AEO"
+        },
+        {
+          "_key": "k02b",
+          "_type": "span",
+          "marks": [],
+          "text": " covers the metrics in more depth."
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "k029",
+          "_type": "link",
+          "href": "/blog/how-to-measure-aeo-metrics-that-matter"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "k02e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k02d",
+          "_type": "span",
+          "marks": [],
+          "text": "What AEO is not"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k02h",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k02f",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "A guarantee of position one in ChatGPT."
+        },
+        {
+          "_key": "k02g",
+          "_type": "span",
+          "marks": [],
+          "text": " An agency cannot reliably promise a particular recommendation or a fixed number of enquiries."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k02k",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k02i",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "A one-off schema exercise."
+        },
+        {
+          "_key": "k02j",
+          "_type": "span",
+          "marks": [],
+          "text": " Technical work is one part of a programme that also needs useful content, relevant evidence and measurement."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k02n",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k02l",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Traditional backlink building with a new label."
+        },
+        {
+          "_key": "k02m",
+          "_type": "span",
+          "marks": [],
+          "text": " Links, brand mentions and source citations are different things, and should be explained and measured accordingly."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k02q",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k02o",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "A replacement for SEO or paid search."
+        },
+        {
+          "_key": "k02p",
+          "_type": "span",
+          "marks": [],
+          "text": " Each can serve a role in your marketing plan. AEO work should be coordinated with relevant existing activity and assessed against its own agreed objectives."
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k02s",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k02r",
+          "_type": "span",
+          "marks": [],
+          "text": "You should be buying clear deliverables and a research-led process, with an honest explanation of the outcomes the agency can influence and those it cannot control."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k02u",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k02t",
+          "_type": "span",
+          "marks": [],
+          "text": "What to measure during the first six months"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k02w",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k02v",
+          "_type": "span",
+          "marks": [],
+          "text": "Use a timeline to organise delivery and review the evidence. It should not promise that mentions, citations or enquiries will increase in a particular month."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k02y",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k02x",
+          "_type": "span",
+          "marks": [],
+          "text": "DomiSearch’s standard initial programme runs for 90 days. Work in months four to six depends on the continuing service and priorities agreed after that period."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k030",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k02z",
+          "_type": "span",
+          "marks": [],
+          "text": "Month 1 establishes the starting point and priorities"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "k032",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k031",
+          "_type": "span",
+          "marks": [],
+          "text": "Agree the buyer questions, record the baseline and complete the audit. Confirm priority technical fixes, page improvements, the content plan and the approval process."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k034",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k033",
+          "_type": "span",
+          "marks": [],
+          "text": "The first review should establish what has been measured, what work has started and what dependencies need resolving. Early visibility changes can be recorded without treating them as proof of a lasting trend."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k036",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k035",
+          "_type": "span",
+          "marks": [],
+          "text": "Months 2 and 3 focus on delivery and learning"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "k038",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k037",
+          "_type": "span",
+          "marks": [],
+          "text": "Continue the agreed website improvements and publish approved content. Review whether the work is improving coverage of your services and the questions buyers need answered."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k03a",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k039",
+          "_type": "span",
+          "marks": [],
+          "text": "Monitor changes in appearances, citations, competitor visibility and brand representation against the baseline. Early movement may occur, but it should be assessed across the tracked set and over time."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k03c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k03b",
+          "_type": "span",
+          "marks": [],
+          "text": "Months 4 to 6 build on the review if work continues"
+        }
+      ],
+      "markDefs": [],
+      "style": "h3"
+    },
+    {
+      "_key": "k03e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k03d",
+          "_type": "span",
+          "marks": [],
+          "text": "Use the 90-day review to identify remaining gaps and agree the next work. That could involve improving further pages, expanding useful content or strengthening evidence around priority services."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k03g",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k03f",
+          "_type": "span",
+          "marks": [],
+          "text": "Assess whether visibility is becoming more consistent on commercially relevant questions, which sources are being cited and whether identifiable visits or enquiries support the wider picture. Flat or mixed results should prompt investigation and a decision about what to change."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k03i",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k03h",
+          "_type": "span",
+          "marks": [],
+          "text": "Citation visibility is one result to measure, alongside brand appearances and business outcomes. An answer can name your business while citing another website, so mentions and citations should be distinguished."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k03k",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k03j",
+          "_type": "span",
+          "marks": [],
+          "text": "How to evaluate an AEO agency"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k03m",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k03l",
+          "_type": "span",
+          "marks": [],
+          "text": "Ask the agency to show how its research connects to its proposed delivery. Use this short checklist to compare the scope behind the pitch:"
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k03p",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k03n",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Platforms covered:"
+        },
+        {
+          "_key": "k03o",
+          "_type": "span",
+          "marks": [],
+          "text": " which AI experiences are monitored, and how are the buyer questions selected?"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k03s",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k03q",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Reporting:"
+        },
+        {
+          "_key": "k03r",
+          "_type": "span",
+          "marks": [],
+          "text": " what baseline, definitions and tracking frequency support the figures?"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k03v",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k03t",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Technical delivery:"
+        },
+        {
+          "_key": "k03u",
+          "_type": "span",
+          "marks": [],
+          "text": " which changes will the agency implement, and what requires your developer?"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k03y",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k03w",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Content and credibility:"
+        },
+        {
+          "_key": "k03x",
+          "_type": "span",
+          "marks": [],
+          "text": " how will your expertise and evidence shape the work? If original research or digital PR is proposed, what is included?"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k041",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k03z",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Ownership:"
+        },
+        {
+          "_key": "k040",
+          "_type": "span",
+          "marks": [],
+          "text": " what content and website assets do you keep, and when does monitoring end?"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k044",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k042",
+          "_type": "span",
+          "marks": [
+            "strong"
+          ],
+          "text": "Timescales and costs:"
+        },
+        {
+          "_key": "k043",
+          "_type": "span",
+          "marks": [],
+          "text": " what will be delivered, when will it be reviewed, and what sits outside the fee?"
+        }
+      ],
+      "level": 1,
+      "listItem": "bullet",
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k04c",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k045",
+          "_type": "span",
+          "marks": [],
+          "text": "For a provider comparison, read our guide to "
+        },
+        {
+          "_key": "k047",
+          "_type": "span",
+          "marks": [
+            "k046"
+          ],
+          "text": "the best AEO agencies in the UK"
+        },
+        {
+          "_key": "k048",
+          "_type": "span",
+          "marks": [],
+          "text": ". Recruitment businesses can also use our guide on "
+        },
+        {
+          "_key": "k04a",
+          "_type": "span",
+          "marks": [
+            "k049"
+          ],
+          "text": "how to choose an AEO agency as a recruitment business"
+        },
+        {
+          "_key": "k04b",
+          "_type": "span",
+          "marks": [],
+          "text": ". Use the checklist above to assess each provider’s current proposal and fit for your business. "
+        },
+        {
+          "_type": "span",
+          "_key": "ed0b0s0",
+          "text": "If you’re weighing an agency against other ways of getting the work done, see ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "ed0b0s1",
+          "text": "AEO agency vs consultant vs in-house",
+          "marks": [
+            "ed0b0m0"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "ed0b0s2",
+          "text": ".",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "k046",
+          "_type": "link",
+          "href": "/blog/best-aeo-agencies-uk"
+        },
+        {
+          "_key": "k049",
+          "_type": "link",
+          "href": "/blog/how-to-choose-an-aeo-agency-recruitment"
+        },
+        {
+          "_type": "link",
+          "_key": "ed0b0m0",
+          "href": "/blog/aeo-agency-vs-consultant-vs-in-house"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "k04e",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k04d",
+          "_type": "span",
+          "marks": [],
+          "text": "Find out where your business stands in AI search"
+        }
+      ],
+      "markDefs": [],
+      "style": "h2"
+    },
+    {
+      "_key": "k04g",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k04f",
+          "_type": "span",
+          "marks": [],
+          "text": "Start with a free discovery call to discuss your business, ideal clients, target markets and priorities."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k04i",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k04h",
+          "_type": "span",
+          "marks": [],
+          "text": "If there is a fit, we research your current AI visibility and prepare a tailored audit and proposed 90-day roadmap. On a separate call, we walk through the relevant buyer questions, competitor appearances, identified gaps and recommended work, including scope, timings and investment. "
+        },
+        {
+          "_type": "span",
+          "_key": "ed1b0s0",
+          "text": "Our ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "ed1b0s1",
+          "text": "visibility audit page",
+          "marks": [
+            "ed1b0m0"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "ed1b0s2",
+          "text": " shows what that covers, with a sample report.",
+          "marks": []
+        }
+      ],
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "ed1b0m0",
+          "href": "/visibility-audit"
+        }
+      ],
+      "style": "normal"
+    },
+    {
+      "_key": "k04k",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k04j",
+          "_type": "span",
+          "marks": [],
+          "text": "The research is prepared before the walkthrough. There is no obligation to proceed."
+        }
+      ],
+      "markDefs": [],
+      "style": "normal"
+    },
+    {
+      "_key": "k04n",
+      "_type": "block",
+      "children": [
+        {
+          "_key": "k04m",
+          "_type": "span",
+          "marks": [
+            "k04l"
+          ],
+          "text": "Book a free discovery call with DomiSearch"
+        }
+      ],
+      "markDefs": [
+        {
+          "_key": "k04l",
+          "_type": "link",
+          "href": "https://calendly.com/domisearch/discovery-call"
+        }
+      ],
+      "style": "normal"
+    }
+  ],
+  "category": {
+    "_ref": "category-aeo",
+    "_type": "reference"
+  },
+  "excerpt": "An AEO agency researches the questions your buyers ask AI tools, examines who is recommended and which sources are cited, then uses that evidence to guide website improvements, content and measurement. The six deliverables to look for, what AEO is not, and what to measure in the first six months.",
+  "faqs": [
+    {
+      "_key": "faq0",
+      "_type": "faq",
+      "answer": "No. Recruitment is a core focus, and we also work with other service businesses. The research and delivery plan are tailored to each client’s audience, services and markets.",
+      "question": "Does DomiSearch only work with recruitment agencies?"
+    },
+    {
+      "_key": "faq1",
+      "_type": "faq",
+      "answer": "No. The standard programme includes 36 new or refreshed pieces, with the mix agreed after the audit. We prioritise useful additions and improvements to existing content around the gaps identified.",
+      "question": "Are all 36 content pieces new articles?"
+    },
+    {
+      "_key": "faq2",
+      "_type": "faq",
+      "answer": "It should not be assumed. DomiSearch reviews relevant sources and credibility gaps, while any additional outreach, original research or placement activity must be specified in the agreed scope.",
+      "question": "Is digital PR included in every AEO programme?"
+    },
+    {
+      "_key": "faq3",
+      "_type": "faq",
+      "answer": "Yes, provided responsibilities are clear. We can account for relevant existing audits and planned changes when agreeing technical work, content and implementation.",
+      "question": "Can an AEO agency work with our existing SEO provider?"
+    },
+    {
+      "_key": "faq4",
+      "_type": "faq",
+      "answer": "We review progress against the baseline and discuss the next priorities. The content and agreed improvements delivered to your website remain with you; ongoing monitoring and further optimisation depend on the continuing service.",
+      "question": "What happens after the initial 90 days?"
+    }
+  ],
+  "featured": false,
+  "pillarStatus": "standalone",
+  "publishedAt": "2026-10-16T12:25:28.528Z",
+  "seo": {
+    "_type": "object",
+    "metaDescription": "What an AEO agency actually delivers: the visibility baseline, audits, content, structured data, cited-source work and tracking you should expect.",
+    "metaTitle": "What Does an AEO Agency Do? Six Deliverables to Expect",
+    "noIndex": false,
+    "ogDescription": "Six deliverables a credible AEO programme should include, what AEO is not, and how to measure the first six months without being sold a screenshot.",
+    "ogTitle": "What you are actually buying from an AEO agency"
+  },
+  "slug": {
+    "_type": "slug",
+    "current": "what-does-an-aeo-agency-do"
+  },
+  "tags": [
+    "AEO",
+    "AI Search",
+    "Agency",
+    "Strategy"
+  ],
+  "title": "What Does an AEO Agency Do?",
+  "tldr": "An answer engine optimisation (AEO) agency works to improve how your brand is discovered, mentioned and cited in AI-generated answers. It researches the questions your buyers ask, examines the businesses and sources appearing in those answers, and uses that evidence to guide website improvements, content and ongoing measurement.",
+  "_baseRev": "OEDVg6VPVV9kVZmk1vubdU",
+  "_updatedAt": "2026-12-18T14:13:16.042Z"
+}
