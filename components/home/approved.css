@@ -1360,3 +1360,9 @@
 @media(max-width:420px){
  .ds-site .ds-audit-report-bar{flex-direction:column;align-items:flex-start;gap:10px}
 }
+
+/* Homepage scroll reveals (RevealOnScroll.tsx). Nothing is hidden in the
+   server HTML: the script sets "pending" only on elements still below the
+   fold, then "in" as they arrive, then removes the attribute altogether. */
+.ds-site [data-reveal-state="pending"]{opacity:0;translate:0 34px}
+.ds-site [data-reveal-state="in"]{opacity:1;translate:0 0;transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--reveal-delay,0ms),translate .85s cubic-bezier(.2,.7,.2,1) var(--reveal-delay,0ms)}

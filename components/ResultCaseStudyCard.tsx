@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "@/components/Icons";
+import { CountUp } from "@/components/home/CountUp";
 import { resultHref, type ResultCaseStudy } from "@/content/results";
 
 type Cta = {
@@ -52,6 +53,9 @@ export function ResultCaseStudyCard({
   const showSector = eyebrow || r.sector !== r.overlay.text;
   const action: Cta = cta ?? { label: "Read case study", href: resultHref(r) };
   const isDefaultAction = !cta;
+  // A card headline that opens with a figure ("52 new paying customers…")
+  // counts that figure up when it scrolls into view. Page headers stay static.
+  const lead = isPage ? null : r.headline.match(/^(\d+)(\s[\s\S]*)$/);
   const className = ["ds-result", isPage && "ds-result-page", look === "home" && "ds-result--home"]
     .filter(Boolean)
     .join(" ");
@@ -85,7 +89,16 @@ export function ResultCaseStudyCard({
 
       <div className="ds-result-body">
         {showSector && <span className="ds-result-sector">{r.sector}</span>}
-        <Heading className="ds-result-headline">{r.headline}</Heading>
+        <Heading className="ds-result-headline">
+          {lead ? (
+            <>
+              <CountUp value={Number(lead[1])} />
+              {lead[2]}
+            </>
+          ) : (
+            r.headline
+          )}
+        </Heading>
         <p className="ds-result-summary">{r.summary}</p>
 
         <div className="ds-result-foot">

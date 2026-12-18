@@ -5,6 +5,7 @@ import { site } from "@/lib/site";
 import type { TrustpilotReview } from "@/lib/trustpilot";
 import { homeFaqs } from "./faqs";
 import { MagneticCta } from "./MagneticCta";
+import { RevealOnScroll } from "./RevealOnScroll";
 import { ReviewsCarousel } from "./ReviewsCarousel";
 import { Ticker } from "./Ticker";
 import { ArrowDownWobble, ArrowHook, ArrowSwoop, Note } from "./Note";
@@ -171,7 +172,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
 
       <main className="ds-page">
         {/* ===== Client strip ===== */}
-        <section className="ds-client-strip ds-wrap" aria-label="Selected client brands">
+        <section className="ds-client-strip ds-wrap" aria-label="Selected client brands" data-reveal>
           <span className="ds-eyebrow">Some of the businesses we’ve worked with</span>
           <ClientLogos />
         </section>
@@ -179,11 +180,11 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
         {/* ===== Real results from AI search (content/results.ts) ===== */}
         <section id="results" className="ds-section ds-wrap ds-band-dark" aria-labelledby="results-heading">
           <div className="ds-results">
-            <div className="ds-results-intro">
+            <div className="ds-results-intro" data-reveal>
               <span className="ds-eyebrow">The evidence</span>
               <h2 id="results-heading">Real results from AI search.</h2>
             </div>
-            <div className="ds-results-list">
+            <div className="ds-results-list" data-reveal="children">
               {RESULTS.filter((r) => r.showOn.page === "home").map((r) => (
                 <ResultCaseStudyCard key={r.slug} result={r} look="home" />
               ))}
@@ -193,7 +194,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
 
         {/* ===== How it works ===== */}
         <section id="how-it-works" className="ds-journey ds-section ds-wrap">
-          <div className="ds-journey-heading">
+          <div className="ds-journey-heading" data-reveal>
             <span className="ds-eyebrow">How it works</span>
             <h2>
               How we help turn AI searches{" "}
@@ -202,9 +203,9 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
             </h2>
             <p>Helping the right people find your business, trust your expertise and get in touch.</p>
           </div>
-          <div className="ds-journey-scenario">Following a recruitment buyer’s journey</div>
+          <div className="ds-journey-scenario" data-reveal>Following a recruitment buyer’s journey</div>
 
-          <article className="ds-journey-row">
+          <article className="ds-journey-row" data-reveal="children">
             <div className="ds-journey-copy">
               <span className="ds-journey-number">01 / Research</span>
               <h3>
@@ -258,7 +259,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
             </div>
           </article>
 
-          <article className="ds-journey-row ds-journey-reverse">
+          <article className="ds-journey-row ds-journey-reverse" data-reveal="children">
             <div className="ds-journey-copy">
               <span className="ds-journey-number">02 / Content &amp; website</span>
               <h3>
@@ -311,7 +312,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
             </div>
           </article>
 
-          <article className="ds-journey-row">
+          <article className="ds-journey-row" data-reveal="children">
             <div className="ds-journey-copy">
               <span className="ds-journey-number">03 / Enquiries</span>
               <h3>We make it easier for interested buyers to get in touch.</h3>
@@ -357,7 +358,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
             </div>
           </article>
 
-          <article className="ds-journey-row ds-journey-reverse">
+          <article className="ds-journey-row ds-journey-reverse" data-reveal="children">
             <div className="ds-journey-copy">
               <span className="ds-journey-number">04 / Measure &amp; improve</span>
               <h3>
@@ -410,7 +411,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
             </div>
           </article>
 
-          <div className="ds-journey-cta">
+          <div className="ds-journey-cta" data-reveal>
             <p>Want to see how this would work for your business?</p>
             <div className="ds-journey-cta-actions">
               <a className="ds-text-link" href="/methodology">
@@ -425,7 +426,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
 
         {/* ===== First 90 days ===== */}
         <section className="ds-plan ds-wrap ds-band-dark" id="programme">
-          <div className="ds-plan-header">
+          <div className="ds-plan-header" data-reveal>
             <div>
               <span className="ds-eyebrow">The programme</span>
               <h2>Your first 90 days with DomiSearch.</h2>
@@ -435,7 +436,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
               review what the evidence shows.
             </p>
           </div>
-          <div className="ds-timeline">
+          <div className="ds-timeline" data-reveal="children">
             <article className="ds-month">
               <span className="ds-eyebrow">Month one</span>
               <h3>Research &amp; foundations</h3>
@@ -452,7 +453,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
               <p>Review the tracked answers, look at the changes and set the next priorities together.</p>
             </article>
           </div>
-          <div className="ds-plan-bottom">
+          <div className="ds-plan-bottom" data-reveal>
             <p>
               We track progress throughout. The first 90 days are a defined period to deliver and review,
               not a deadline for a guaranteed recommendation.
@@ -465,12 +466,12 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
 
         {/* ===== Who we work with ===== */}
         <section className="ds-sector ds-section ds-wrap">
-          <div>
+          <div data-reveal>
             <span className="ds-eyebrow">Who we work with</span>
             <h2>AI search for service businesses.</h2>
             <p className="ds-lead">When clients compare expertise before they get in touch, the recommendation matters.</p>
           </div>
-          <div className="ds-sector-list">
+          <div className="ds-sector-list" data-reveal="children">
             {SECTORS.map((s) =>
               s.external ? (
                 <ExternalLink key={s.label} href={s.href}>
@@ -495,7 +496,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
 
         {/* ===== Meet the founder ===== */}
         <section className="ds-people" id="about">
-          <div className="ds-founder-inner ds-wrap">
+          <div className="ds-founder-inner ds-wrap" data-reveal="children">
             <figure className="ds-founder-photo">
               <div className="ds-founder-frame">
                 <Image
@@ -545,7 +546,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
 
         {/* ===== Reviews: every Trustpilot review, in full ===== */}
         <section id="reviews" className="ds-reviews ds-section ds-wrap ds-band-dark" aria-labelledby="reviews-heading">
-          <div className="ds-voices-header">
+          <div className="ds-voices-header" data-reveal>
             <div>
               <span className="ds-eyebrow">In our clients’ words</span>
               <h2 id="reviews-heading">
@@ -561,12 +562,14 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
               <span>Read them on Trustpilot <ArrowUpRight /></span>
             </ExternalLink>
           </div>
-          <ReviewsCarousel reviews={reviews} />
+          <div data-reveal>
+            <ReviewsCarousel reviews={reviews} />
+          </div>
         </section>
 
         {/* ===== FAQ ===== */}
         <section className="ds-faq ds-section ds-wrap">
-          <div className="ds-faq-intro">
+          <div className="ds-faq-intro" data-reveal>
             <span className="ds-eyebrow">Before we talk</span>
             <h2>
               Common{" "}
@@ -575,7 +578,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
             </h2>
             <p>What the work involves, how we measure it and what you can expect.</p>
           </div>
-          <div className="ds-faq-list">
+          <div className="ds-faq-list" data-reveal="children">
             {homeFaqs.map((f, i) => (
               <details key={f.question} open={i === 0}>
                 <summary>{f.question}</summary>
@@ -587,7 +590,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
 
         {/* ===== Visibility review form ===== */}
         <section className="ds-review ds-section ds-wrap" id="visibility-check">
-          <div className="ds-review-copy">
+          <div className="ds-review-copy" data-reveal>
             <span className="ds-eyebrow">Start with the evidence</span>
             <h2>
               Find out where{" "}
@@ -604,7 +607,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
               Want to see what we look at first? <a href="/visibility-audit">Read a sample audit</a>.
             </p>
           </div>
-          <div className="ds-form-column">
+          <div className="ds-form-column" data-reveal>
             <div className="ds-note-form">
               <Note tone="paper" rotate={1.5}>Find out who AI recommends.</Note>
               <ArrowDownWobble className="ds-note-form-arrow" />
@@ -614,6 +617,7 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
         </section>
 
       </main>
+      <RevealOnScroll />
       <Footer />
     </div>
   );
