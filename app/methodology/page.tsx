@@ -298,6 +298,13 @@ export default function MethodologyPage() {
               move too.
             </p>
             <p>You see the outcome in a monthly report and strategy call, with the next priorities agreed.</p>
+            <p>
+              For a worked example on our own website, read{" "}
+              <a className="ds-method-inline-link" href="/blog/ai-search-recruitment-agency-study">
+                our study of 1,500 AI answers
+              </a>
+              .
+            </p>
           </div>
 
           <div className="ds-method-signals">
@@ -342,6 +349,7 @@ export default function MethodologyPage() {
         <CTA
           heading="Find out where your business stands."
           sub="Book a free 30-minute discovery call. We’ll talk through the questions your buyers ask before choosing a provider and where your business appears in AI answers today. If AI search isn’t the right priority for you yet, we’ll say so."
+          secondary={{ label: "See a sample audit", href: "/visibility-audit" }}
         />
       </main>
       <Footer />

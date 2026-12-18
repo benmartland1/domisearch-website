@@ -600,6 +600,9 @@ export function ApprovedHome({ reviews, reviewCount }: { reviews: TrustpilotRevi
               <li>Who is being recommended instead</li>
               <li>The gaps we’d work on first</li>
             </ul>
+            <p className="ds-talk-option">
+              Want to see what we look at first? <a href="/visibility-audit">Read a sample audit</a>.
+            </p>
           </div>
           <div className="ds-form-column">
             <div className="ds-note-form">

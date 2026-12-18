@@ -81,5 +81,11 @@ export const blockContent = defineType({
     defineArrayMember({ type: "callout" }),
     defineArrayMember({ type: "table" }),
     defineArrayMember({ type: "divider" }),
+    defineArrayMember({ type: "keyFacts" }),
+    defineArrayMember({ type: "statGrid" }),
+    defineArrayMember({ type: "chart" }),
+    defineArrayMember({ type: "steps" }),
+    defineArrayMember({ type: "caseStudy" }),
+    defineArrayMember({ type: "cta" }),
   ],
 });

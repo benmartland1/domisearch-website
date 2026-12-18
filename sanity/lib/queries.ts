@@ -27,6 +27,7 @@ const summaryFields = groq`
   author->{ ${authorFields} },
   category->{ title, "slug": slug.current, description },
   "noIndex": coalesce(seo.noIndex, false),
+  pillarTopic,
   // Word count rather than the body itself, so the listing does not ship the
   // full text of every post just to print "8 min read".
   "wordCount": length(string::split(pt::text(body), " "))
@@ -49,7 +50,6 @@ export const postBySlugQuery = groq`
     faqs[]{ question, answer },
     seo,
     pillarStatus,
-    pillarTopic,
     pillarPage,
     _updatedAt
   }
@@ -58,12 +58,4 @@ export const postBySlugQuery = groq`
 /** Slugs only — used by generateStaticParams. */
 export const postSlugsQuery = groq`
   *[_type == "post" && defined(slug.current) && defined(publishedAt)].slug.current
-`;
-
-/** Sibling posts for the "keep reading" rail. */
-export const relatedPostsQuery = groq`
-  *[_type == "post" && defined(slug.current) && defined(publishedAt) && slug.current != $slug]
-    | order(publishedAt desc, slug.current asc)[0...3] {
-      ${summaryFields}
-    }
 `;

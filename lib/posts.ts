@@ -2,12 +2,8 @@ import GithubSlugger from "github-slugger";
 import readingTime from "reading-time";
 import type { PortableTextBlock } from "next-sanity";
 import { client } from "@/sanity/lib/client";
-import {
-  allPostsQuery,
-  postBySlugQuery,
-  postSlugsQuery,
-  relatedPostsQuery,
-} from "@/sanity/lib/queries";
+import { allPostsQuery, postBySlugQuery, postSlugsQuery } from "@/sanity/lib/queries";
+import { getPreviewPosts } from "./preview-posts";
 
 /**
  * The blog's data layer, backed by Sanity.
@@ -28,6 +24,8 @@ export type SanityImageRef = {
   caption?: string;
   hotspot?: unknown;
   crop?: unknown;
+  /** Preview posts only: a file under /public, uploaded to Sanity on publish. */
+  previewSrc?: string;
 };
 
 export type PostAuthor = {
@@ -69,6 +67,8 @@ export type PostSummary = {
   category?: PostCategory;
   noIndex?: boolean;
   wordCount?: number;
+  /** The topic cluster the post belongs to. Used to choose related posts. */
+  pillarTopic?: string;
 };
 
 export type Faq = { question: string; answer: string };
@@ -95,20 +95,69 @@ function tagged(tags: string[]) {
   return { next: { tags } } as const;
 }
 
+/**
+ * Preview builds layer the posts awaiting sign-off over what Sanity returns
+ * (see lib/preview-posts.ts). On production `getPreviewPosts` is always empty,
+ * so these three functions are plain Sanity reads there.
+ */
 export async function getAllPosts(): Promise<PostSummary[]> {
-  return client.fetch<PostSummary[]>(allPostsQuery, {}, tagged([POSTS_TAG]));
+  const [published, pending] = await Promise.all([
+    client.fetch<PostSummary[]>(allPostsQuery, {}, tagged([POSTS_TAG])),
+    getPreviewPosts(),
+  ]);
+  if (pending.length === 0) return published;
+
+  const pendingIds = new Set(pending.map((p) => p._id));
+  return [...published.filter((p) => !pendingIds.has(p._id)), ...pending].sort(
+    (a, b) => b.publishedAt.localeCompare(a.publishedAt) || a.slug.localeCompare(b.slug),
+  );
 }
 
 export async function getPostSlugs(): Promise<string[]> {
-  return client.fetch<string[]>(postSlugsQuery, {}, tagged([POSTS_TAG]));
+  const [published, pending] = await Promise.all([
+    client.fetch<string[]>(postSlugsQuery, {}, tagged([POSTS_TAG])),
+    getPreviewPosts(),
+  ]);
+  return [...new Set([...published, ...pending.map((p) => p.slug)])];
 }
 
 export async function getPostBySlug(slug: string): Promise<Post | null> {
+  const pending = (await getPreviewPosts()).find((p) => p.slug === slug);
+  if (pending) return pending;
   return client.fetch<Post | null>(postBySlugQuery, { slug }, tagged([POSTS_TAG, `post:${slug}`]));
 }
 
-export async function getRelatedPosts(slug: string): Promise<PostSummary[]> {
-  return client.fetch<PostSummary[]>(relatedPostsQuery, { slug }, tagged([POSTS_TAG]));
+/**
+ * Three posts for the "keep reading" rail, closest in subject first.
+ *
+ * A post in the same topic cluster outranks one that merely shares tags, and
+ * the first tag counts for more than the rest because it is the one that
+ * labels the card. Ties go to the newer post, so a post with nothing in common
+ * with anything still gets the three most recent.
+ */
+export async function getRelatedPosts(
+  post: Pick<PostSummary, "slug" | "tags" | "pillarTopic">,
+): Promise<PostSummary[]> {
+  const all = await getAllPosts();
+  const tags = post.tags ?? [];
+
+  const score = (other: PostSummary): number => {
+    let total = 0;
+    if (post.pillarTopic && other.pillarTopic === post.pillarTopic) total += 6;
+    const otherTags = other.tags ?? [];
+    tags.forEach((tag, i) => {
+      if (!otherTags.includes(tag)) return;
+      total += i === 0 ? 3 : 1;
+    });
+    return total;
+  };
+
+  return all
+    .filter((p) => p.slug !== post.slug)
+    .map((p) => ({ p, s: score(p) }))
+    .sort((a, b) => b.s - a.s || b.p.publishedAt.localeCompare(a.p.publishedAt))
+    .slice(0, 3)
+    .map(({ p }) => p);
 }
 
 /** Posts that belong in sitemap.xml and llms.txt. `noIndex` opts a post out. */
@@ -145,6 +194,29 @@ export function toPlainText(blocks: PortableTextBlock[] | undefined): string {
       const rows = (n.rows as { cells?: string[] }[] | undefined) ?? [];
       out.push(header.join(" "));
       rows.forEach((r) => out.push((r.cells ?? []).join(" ")));
+      return;
+    }
+    // The richer blocks keep their words in `items`, `rows` and a few named
+    // string fields rather than in spans.
+    if (
+      n._type === "keyFacts" ||
+      n._type === "statGrid" ||
+      n._type === "steps" ||
+      n._type === "chart" ||
+      n._type === "cta" ||
+      n._type === "caseStudy"
+    ) {
+      for (const field of ["title", "description", "heading", "text", "caption", "footnote"]) {
+        if (typeof n[field] === "string") out.push(n[field] as string);
+      }
+      for (const list of ["items", "stats", "rows"]) {
+        const entries = (n[list] as Record<string, unknown>[] | undefined) ?? [];
+        for (const entry of entries) {
+          for (const field of ["label", "title", "text", "value", "note"]) {
+            if (typeof entry[field] === "string") out.push(entry[field] as string);
+          }
+        }
+      }
       return;
     }
     if (Array.isArray(n.children)) {

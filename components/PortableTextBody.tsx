@@ -4,13 +4,30 @@ import { PortableText, type PortableTextComponents } from "@portabletext/react";
 import type { PortableTextBlock } from "next-sanity";
 import { buildHeadingIds } from "@/lib/posts";
 import { urlForImage } from "@/sanity/lib/image";
+import {
+  ArticleCta,
+  ArticleTable,
+  CaseStudyCard,
+  Chart,
+  KeyFacts,
+  StatGrid,
+  Steps,
+  type CaseStudyValue,
+  type ChartValue,
+  type CtaValue,
+  type KeyFactsValue,
+  type StatGridValue,
+  type StepsValue,
+  type TableValue,
+} from "@/components/blog/RichBlocks";
 
 /**
  * Renders a post body.
  *
  * This is the replacement for the MDX pipeline, and it deliberately emits the
  * same bare HTML that remark-gfm + rehype-slug did: headings, paragraphs,
- * lists, tables and blockquotes as direct siblings with no wrapper elements.
+ * lists and blockquotes as direct siblings with no wrapper elements (tables
+ * and the richer blocks in components/blog/RichBlocks.tsx bring their own).
  * `.prose-paper` in globals.css styles by element and relies on that - most
  * sharply in `.prose-paper h2#tldr + p`, which only works while the TL;DR
  * heading and its paragraph remain adjacent siblings.
@@ -114,34 +131,17 @@ function buildComponents(ids: Map<string, string>): PortableTextComponents {
         );
       },
 
-      table: ({ value }) => {
-        const v = value as { caption?: string; header?: string[]; rows?: { cells?: string[] }[] };
-        const header = v.header ?? [];
-        const rows = v.rows ?? [];
-        // Emitted bare, exactly as remark-gfm did, so .prose-paper's table
-        // rules and the surrounding sibling spacing are unchanged.
-        return (
-          <table>
-            {v.caption ? <caption className="sr-only">{v.caption}</caption> : null}
-            <thead>
-              <tr>
-                {header.map((cell, i) => (
-                  <th key={i}>{cell}</th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {rows.map((row, r) => (
-                <tr key={r}>
-                  {(row.cells ?? []).map((cell, c) => (
-                    <td key={c}>{cell}</td>
-                  ))}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        );
-      },
+      // The table sits in a scroll container so a wide grid slides sideways
+      // on a phone instead of pushing the page wider. The container carries
+      // the vertical margin the bare <table> used to.
+      table: ({ value }) => <ArticleTable value={value as TableValue} />,
+
+      keyFacts: ({ value }) => <KeyFacts value={value as KeyFactsValue} />,
+      statGrid: ({ value }) => <StatGrid value={value as StatGridValue} />,
+      chart: ({ value }) => <Chart value={value as ChartValue} />,
+      steps: ({ value }) => <Steps value={value as StepsValue} />,
+      cta: ({ value }) => <ArticleCta value={value as CtaValue} />,
+      caseStudy: ({ value }) => <CaseStudyCard value={value as CaseStudyValue} />,
     },
 
     hardBreak: () => <br />,

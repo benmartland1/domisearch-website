@@ -1,0 +1,1913 @@
+{
+  "_id": "post-ai-search-recruitment-agency-study",
+  "_type": "post",
+  "title": "Which pages do AI tools use when recruiters choose an AEO agency? We analysed 1,500 answers",
+  "slug": {
+    "_type": "slug",
+    "current": "ai-search-recruitment-agency-study"
+  },
+  "excerpt": "Original research: ten UK recruitment questions tracked across five AI platforms for 30 days. 315 of 1,500 answers named DomiSearch and 552 used one of our pages as a source. Which pages appeared, on which platforms and for which buyer decisions.",
+  "tldr": "Our UK agency shortlist featured in the source lists for 233 of 600 answers to questions about which provider to hire. Our recruitment service page appeared in 160 of those 600 source lists. When the question changed to how a recruitment firm could get recommended, a practical guide became the most frequently used page on our site.",
+  "mainImage": {
+    "_type": "image",
+    "previewSrc": "/blog-preview/ai-search-recruitment-agency-study.jpg",
+    "alt": "Title card: Which pages do AI tools use? 1,500 answers analysed. Beside it, the headline figures: 1,500 AI answers, 315 named DomiSearch and 552 used a DomiSearch page."
+  },
+  "body": [
+    {
+      "_type": "block",
+      "_key": "k001",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k000",
+          "text": "Between 17 November and 16 December 2026 we recorded every answer five AI platforms gave to ten questions a UK recruitment firm might ask about AI search. This is what the 1,500 answers showed about our own website: how often we were named, which of our pages the platforms drew on and how much that changed with the question.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "statGrid",
+      "_key": "k002",
+      "items": [
+        {
+          "_type": "stat",
+          "_key": "k002i0",
+          "value": "1,500",
+          "label": "AI answers analysed",
+          "note": "10 questions × 5 platforms × 30 days"
+        },
+        {
+          "_type": "stat",
+          "_key": "k002i1",
+          "value": "315",
+          "label": "Answers that named DomiSearch",
+          "note": "21% of all answers"
+        },
+        {
+          "_type": "stat",
+          "_key": "k002i2",
+          "value": "552",
+          "label": "Answers that used a DomiSearch page as a source",
+          "note": "36.8% of all answers"
+        },
+        {
+          "_type": "stat",
+          "_key": "k002i3",
+          "value": "249",
+          "label": "Answers that used our site without naming us",
+          "note": "45.1% of the 552"
+        }
+      ],
+      "caption": "UK answers from ChatGPT, Perplexity, Gemini, Google AI Overviews and Microsoft Copilot, 17 November to 16 December 2026. None of the questions included the DomiSearch name."
+    },
+    {
+      "_type": "keyFacts",
+      "_key": "k003",
+      "items": [
+        {
+          "_type": "fact",
+          "_key": "k003i0",
+          "label": "We tracked 10 UK questions across five platforms",
+          "text": "every day from 17 November to 16 December 2026. That gave us 1,500 recorded answers."
+        },
+        {
+          "_type": "fact",
+          "_key": "k003i1",
+          "label": "DomiSearch appeared by name in 315 answers.",
+          "text": "Of those, 299 came from the four questions asking which agency to hire."
+        },
+        {
+          "_type": "fact",
+          "_key": "k003i2",
+          "label": "At least one DomiSearch page appeared in the sources for 552 answers.",
+          "text": "In 249 of those, the answer didn’t name us."
+        },
+        {
+          "_type": "fact",
+          "_key": "k003i3",
+          "label": "The questions modelled recruitment firms choosing a marketing supplier.",
+          "text": "A separate study would be needed to see which recruiters an employer looking to fill a vacancy would find."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k005",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k004",
+          "text": "Why look at individual pages?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k007",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k006",
+          "text": "If you asked me which page on our website I’d want a recruitment director to see before booking a call, I’d probably send them to the recruitment service page. It explains who we work with, how we review answers and what we’ve achieved for a recruitment firm.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k009",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k008",
+          "text": "The page that came up most often when the question was about choosing a supplier was an article we’d written comparing agencies. That matters because a buyer who only encounters the comparison may never get as far as the detail on the service page.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k00e",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k00b",
+          "href": "https://www.searchable.com/features/aeo-insights/mentions-citations"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k00a",
+          "text": "We wanted to see whether the same thing happened when the question changed. We grouped the ten questions by the decision involved and counted the appearances of each page in the sources that ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k00c",
+          "text": "Searchable",
+          "marks": [
+            "k00b"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k00d",
+          "text": " recorded.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k00g",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k00f",
+          "text": "Which questions put DomiSearch in the answer?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "chart",
+      "_key": "k00h",
+      "variant": "bars",
+      "title": "Brand mentions and source appearances by buyer decision",
+      "description": "Answers that named DomiSearch, and answers that used at least one DomiSearch page as a source, as a share of the answers in each question group.",
+      "series": [
+        "Named DomiSearch",
+        "Used a DomiSearch page"
+      ],
+      "rows": [
+        {
+          "_type": "chartRow",
+          "_key": "k00hr0",
+          "label": "Choosing a provider",
+          "note": "4 questions",
+          "values": [
+            299,
+            337
+          ],
+          "total": 600
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k00hr1",
+          "label": "Deciding whether to invest",
+          "note": "4 questions",
+          "values": [
+            1,
+            90
+          ],
+          "total": 600
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k00hr2",
+          "label": "Getting recommended",
+          "note": "2 questions",
+          "values": [
+            15,
+            125
+          ],
+          "total": 300
+        }
+      ],
+      "footnote": "Source: DomiSearch analysis of 1,500 AI answers recorded in Searchable. UK, 17 November to 16 December 2026."
+    },
+    {
+      "_type": "table",
+      "_key": "k00j",
+      "header": [
+        "Question group",
+        "Answers",
+        "Named DomiSearch",
+        "Used our site"
+      ],
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k00k",
+          "cells": [
+            "Choosing a provider",
+            "600",
+            "299",
+            "337"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00l",
+          "cells": [
+            "Deciding whether to invest",
+            "600",
+            "1",
+            "90"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00m",
+          "cells": [
+            "Getting recommended",
+            "300",
+            "15",
+            "125"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k00n",
+          "cells": [
+            "**Total**",
+            "**1,500**",
+            "**315**",
+            "**552**"
+          ]
+        }
+      ],
+      "numeric": true,
+      "caption": "Answers, brand mentions and source appearances by question group"
+    },
+    {
+      "_type": "block",
+      "_key": "k00p",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k00o",
+          "text": "The difference between 299 mentions and one is striking. It also makes sense when you read the questions. If someone asks which agency to hire, an answer needs names. Someone deciding whether to invest can get a perfectly useful answer without seeing a supplier mentioned at all.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k00r",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k00q",
+          "text": "The more useful question for our content team was which of our pages the engines reached for in each situation.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k00t",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k00s",
+          "text": "Which pages appeared most often?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k00v",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k00u",
+          "text": "These are the four DomiSearch pages that appeared most often across the full sample. Each panel counts the answers in that question group that included the page in their recorded sources.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "chart",
+      "_key": "k00w",
+      "variant": "panels",
+      "title": "The page AI tools used changed with the buyer’s decision",
+      "description": "Answers that included each DomiSearch page in their recorded sources. Bars show the share of answers in each question group.",
+      "series": [
+        "Choosing a provider",
+        "Deciding whether to invest",
+        "Getting recommended"
+      ],
+      "seriesTotals": [
+        600,
+        600,
+        300
+      ],
+      "rows": [
+        {
+          "_type": "chartRow",
+          "_key": "k00wr0",
+          "label": "UK agency shortlist (comparison article)",
+          "values": [
+            233,
+            21,
+            3
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k00wr1",
+          "label": "Recruitment service page",
+          "values": [
+            160,
+            20,
+            1
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k00wr2",
+          "label": "ChatGPT guide for recruiters (how-to guide)",
+          "values": [
+            8,
+            11,
+            121
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k00wr3",
+          "label": "Recruitment AEO explainer",
+          "values": [
+            25,
+            56,
+            2
+          ]
+        }
+      ],
+      "footnote": "A page is counted once per answer. An answer can include more than one page, so the bars in a panel do not add up to a total."
+    },
+    {
+      "_type": "table",
+      "_key": "k00y",
+      "header": [
+        "DomiSearch page",
+        "Choosing a provider (600)",
+        "Deciding whether to invest (600)",
+        "Getting recommended (300)"
+      ],
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k00z",
+          "cells": [
+            "[UK agency shortlist](/blog/best-ai-search-agencies-recruitment-uk)",
+            "233",
+            "21",
+            "3"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k010",
+          "cells": [
+            "[Recruitment service](/recruitment)",
+            "160",
+            "20",
+            "1"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k011",
+          "cells": [
+            "[ChatGPT guide for recruiters](/blog/recruitment-agency-recommended-by-chatgpt)",
+            "8",
+            "11",
+            "121"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k012",
+          "cells": [
+            "[Recruitment AEO explainer](/blog/aeo-for-recruitment-agencies)",
+            "25",
+            "56",
+            "2"
+          ]
+        }
+      ],
+      "numeric": true,
+      "caption": "Source appearances of the four most-used DomiSearch pages by question group"
+    },
+    {
+      "_type": "block",
+      "_key": "k014",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k013",
+          "text": "Each buyer decision had a different most-used page, and each of those pages was a different kind of content.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k016",
+      "header": [
+        "Buyer decision",
+        "Most-used page",
+        "Type of content",
+        "Source appearances"
+      ],
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k017",
+          "cells": [
+            "Choosing a provider",
+            "UK agency shortlist",
+            "Comparison article",
+            "233 of 600 answers"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k018",
+          "cells": [
+            "Deciding whether to invest",
+            "Recruitment AEO explainer",
+            "Explainer",
+            "56 of 600 answers"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k019",
+          "cells": [
+            "Getting recommended",
+            "ChatGPT guide for recruiters",
+            "How-to guide",
+            "121 of 300 answers"
+          ]
+        }
+      ],
+      "layout": "stacked",
+      "caption": "The most-used DomiSearch page for each buyer decision, with its content type"
+    },
+    {
+      "_type": "block",
+      "_key": "k01b",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01a",
+          "text": "How much did the shortlist and the service page overlap?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01d",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01c",
+          "text": "The shortlist and the service page appeared together in 103 supplier answers. Another 130 included the shortlist without the service page, and 57 included the service page without the shortlist. In total, 290 distinct answers used at least one of the two pages.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "chart",
+      "_key": "k01e",
+      "variant": "stacked",
+      "title": "600 provider-selection answers, split by which of our two main pages they used",
+      "series": [
+        "Both pages",
+        "Shortlist only",
+        "Service page only",
+        "Neither page"
+      ],
+      "rows": [
+        {
+          "_type": "chartRow",
+          "_key": "k01er0",
+          "label": "Answers to the four provider-selection questions",
+          "values": [
+            103,
+            130,
+            57,
+            310
+          ],
+          "total": 600
+        }
+      ],
+      "footnote": "290 of 600 answers used the shortlist, the service page or both."
+    },
+    {
+      "_type": "block",
+      "_key": "k01g",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01f",
+          "text": "There’s a practical reason to do that arithmetic. Add 233 and 160 together and you’d report 393 answers. You’d have counted the same 103 answers twice.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01i",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01h",
+          "text": "The guide to getting recommended showed an even clearer pattern. Of the 125 practical answers that used any part of our site, 121 included that guide. If our team wants to improve the advice reaching those readers, we know which page to open first.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01k",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01j",
+          "text": "How often was our site used without our name appearing?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01m",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01l",
+          "text": "We matched the source list and the brand mention on each individual answer. That gave us four outcomes.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "chart",
+      "_key": "k01n",
+      "variant": "stacked",
+      "title": "Every one of the 1,500 answers, by what was recorded",
+      "series": [
+        "Named, and a DomiSearch page used",
+        "Page used, not named",
+        "Named, no DomiSearch page in sources",
+        "Neither recorded"
+      ],
+      "rows": [
+        {
+          "_type": "chartRow",
+          "_key": "k01nr0",
+          "label": "All 1,500 answers",
+          "values": [
+            303,
+            249,
+            12,
+            936
+          ],
+          "total": 1500
+        }
+      ],
+      "footnote": "Source: DomiSearch analysis of 1,500 AI answers recorded in Searchable. UK, 17 November to 16 December 2026."
+    },
+    {
+      "_type": "table",
+      "_key": "k01p",
+      "header": [
+        "What Searchable recorded",
+        "Answers"
+      ],
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k01q",
+          "cells": [
+            "DomiSearch named and a DomiSearch page used",
+            "303"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k01r",
+          "cells": [
+            "DomiSearch named without a DomiSearch page in the sources",
+            "12"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k01s",
+          "cells": [
+            "A DomiSearch page used without a brand mention",
+            "249"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k01t",
+          "cells": [
+            "Neither recorded",
+            "936"
+          ]
+        }
+      ],
+      "numeric": true,
+      "caption": "The four outcomes recorded across 1,500 answers"
+    },
+    {
+      "_type": "block",
+      "_key": "k01w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01u",
+          "text": "45.1% of the answers that used our website didn’t name us.",
+          "marks": [
+            "strong"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k01v",
+          "text": " That’s 249 divided by 552. Reporting source appearances as brand mentions would overstate how often buyers saw our name.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "k01x",
+      "tone": "warning",
+      "text": [
+        {
+          "_type": "block",
+          "_key": "k01xc0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000",
+              "text": "A source is not a recommendation.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k001",
+              "text": " A page in the recorded source list may never appear as a link in the answer, and an answer can draw on a page without endorsing the business behind it. We report the two counts separately throughout.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k01z",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k01y",
+          "text": "Did the five platforms behave differently?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "chart",
+      "_key": "k020",
+      "variant": "bars",
+      "title": "Brand mentions and source appearances by platform",
+      "description": "Out of 300 answers per platform: ten questions asked daily for 30 days.",
+      "series": [
+        "Named DomiSearch",
+        "Used a DomiSearch page"
+      ],
+      "max": 300,
+      "rows": [
+        {
+          "_type": "chartRow",
+          "_key": "k020r0",
+          "label": "ChatGPT",
+          "values": [
+            81,
+            111
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k020r1",
+          "label": "Perplexity",
+          "values": [
+            72,
+            162
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k020r2",
+          "label": "Gemini",
+          "values": [
+            33,
+            57
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k020r3",
+          "label": "Google AI Overviews",
+          "values": [
+            94,
+            112
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k020r4",
+          "label": "Microsoft Copilot",
+          "values": [
+            35,
+            110
+          ]
+        }
+      ],
+      "footnote": "Source: DomiSearch analysis of 1,500 AI answers recorded in Searchable. UK, 17 November to 16 December 2026."
+    },
+    {
+      "_type": "table",
+      "_key": "k022",
+      "header": [
+        "Platform",
+        "Answers",
+        "Named DomiSearch",
+        "Used our site"
+      ],
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k023",
+          "cells": [
+            "ChatGPT",
+            "300",
+            "81",
+            "111"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k024",
+          "cells": [
+            "Perplexity",
+            "300",
+            "72",
+            "162"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k025",
+          "cells": [
+            "Gemini",
+            "300",
+            "33",
+            "57"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k026",
+          "cells": [
+            "Google AI Overviews",
+            "300",
+            "94",
+            "112"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k027",
+          "cells": [
+            "Microsoft Copilot",
+            "300",
+            "35",
+            "110"
+          ]
+        }
+      ],
+      "numeric": true,
+      "caption": "Answers, brand mentions and source appearances by platform"
+    },
+    {
+      "_type": "block",
+      "_key": "k029",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k028",
+          "text": "Perplexity returned our pages most often in its sources. Google AI Overviews recorded the most answers naming us. The order changes again if you look at just one question.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02b",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02a",
+          "text": "For “Who’s the best AI search agency for recruitment firms?”, ChatGPT named DomiSearch in 30 of 30 answers. Gemini did so in three. That’s a sizeable difference on the same wording, in the same market, over the same dates. It’s why we’d want to see the results broken down by platform before drawing a conclusion about a particular service.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02d",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02c",
+          "text": "Which platform used which page?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02f",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02e",
+          "text": "The platforms also reached for different pages. ChatGPT included our recruitment service page in 88 of its 300 answers and the how-to guide in one. Perplexity included that guide in 57.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "chart",
+      "_key": "k02g",
+      "variant": "heatmap",
+      "title": "Source appearances of each page, by platform",
+      "description": "Answers that included the page in their recorded sources, out of 300 per platform.",
+      "series": [
+        "ChatGPT",
+        "Perplexity",
+        "Gemini",
+        "Google AI Overviews",
+        "Microsoft Copilot"
+      ],
+      "max": 88,
+      "rows": [
+        {
+          "_type": "chartRow",
+          "_key": "k02gr0",
+          "label": "UK agency shortlist",
+          "note": "Comparison article",
+          "values": [
+            85,
+            80,
+            34,
+            45,
+            13
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02gr1",
+          "label": "Recruitment service page",
+          "note": "Service page",
+          "values": [
+            88,
+            42,
+            9,
+            40,
+            2
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02gr2",
+          "label": "ChatGPT guide for recruiters",
+          "note": "How-to guide",
+          "values": [
+            1,
+            57,
+            17,
+            29,
+            36
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02gr3",
+          "label": "Recruitment AEO explainer",
+          "note": "Explainer",
+          "values": [
+            14,
+            50,
+            0,
+            0,
+            19
+          ]
+        }
+      ],
+      "footnote": "Darker cells mean more answers. A page is counted once per answer."
+    },
+    {
+      "_type": "block",
+      "_key": "k02i",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02h",
+          "text": "What exactly did we ask?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k02k",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02j",
+          "text": "Each UK question generated 150 answers: one a day on each of the five platforms. This grid shows how many of each platform’s 30 answers named DomiSearch.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "chart",
+      "_key": "k02l",
+      "variant": "heatmap",
+      "title": "Answers naming DomiSearch, by question and platform",
+      "description": "Out of 30 daily answers per question on each platform.",
+      "series": [
+        "ChatGPT",
+        "Perplexity",
+        "Gemini",
+        "Google AI Overviews",
+        "Microsoft Copilot"
+      ],
+      "max": 30,
+      "rows": [
+        {
+          "_type": "chartRow",
+          "_key": "k02lr0",
+          "label": "Who’s the best AI search agency for recruitment firms?",
+          "note": "Choosing a provider",
+          "values": [
+            30,
+            24,
+            3,
+            18,
+            11
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02lr1",
+          "label": "Who’s the best AEO agency for recruitment firms?",
+          "note": "Choosing a provider",
+          "values": [
+            25,
+            24,
+            15,
+            23,
+            11
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02lr2",
+          "label": "Which agencies specialise in getting recruitment firms visible in ChatGPT?",
+          "note": "Choosing a provider",
+          "values": [
+            22,
+            19,
+            2,
+            17,
+            9
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02lr3",
+          "label": "Best AEO agencies for recruitment and staffing companies UK",
+          "note": "Choosing a provider",
+          "values": [
+            4,
+            3,
+            13,
+            22,
+            4
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02lr4",
+          "label": "Does AI search matter for recruitment firms trying to win clients?",
+          "note": "Deciding whether to invest",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02lr5",
+          "label": "What is AEO and should recruitment agencies invest in it?",
+          "note": "Deciding whether to invest",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02lr6",
+          "label": "Does my recruitment firm need to optimise towards AI search?",
+          "note": "Deciding whether to invest",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02lr7",
+          "label": "How much does AEO cost for a recruitment agency?",
+          "note": "Deciding whether to invest",
+          "values": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02lr8",
+          "label": "How can my recruitment agency get recommended by ChatGPT?",
+          "note": "Getting recommended",
+          "values": [
+            0,
+            1,
+            0,
+            12,
+            0
+          ]
+        },
+        {
+          "_type": "chartRow",
+          "_key": "k02lr9",
+          "label": "How do recruitment agencies show up in ChatGPT recommendations?",
+          "note": "Getting recommended",
+          "values": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ]
+        }
+      ],
+      "footnote": "Darker cells mean more answers named DomiSearch. A zero means no answer on that platform named us in 30 days."
+    },
+    {
+      "_type": "block",
+      "_key": "k02n",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k02m",
+          "text": "The totals for each question, across all five platforms, are below.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k02p",
+      "header": [
+        "UK question",
+        "Named us",
+        "Used our site"
+      ],
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k02q",
+          "cells": [
+            "Who’s the best AI search agency for recruitment firms?",
+            "86",
+            "89"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k02r",
+          "cells": [
+            "Who’s the best AEO agency for recruitment firms?",
+            "98",
+            "108"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k02s",
+          "cells": [
+            "Which agencies specialise in getting recruitment firms visible in ChatGPT?",
+            "69",
+            "67"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k02t",
+          "cells": [
+            "Best AEO agencies for recruitment and staffing companies UK",
+            "46",
+            "73"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k02u",
+          "cells": [
+            "Does AI search matter for recruitment firms trying to win clients?",
+            "0",
+            "22"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k02v",
+          "cells": [
+            "What is AEO and should recruitment agencies invest in it?",
+            "0",
+            "61"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k02w",
+          "cells": [
+            "Does my recruitment firm need to optimise towards AI search?",
+            "0",
+            "3"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k02x",
+          "cells": [
+            "How much does AEO cost for a recruitment agency?",
+            "1",
+            "4"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k02y",
+          "cells": [
+            "How can my recruitment agency get recommended by ChatGPT?",
+            "13",
+            "60"
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k02z",
+          "cells": [
+            "How do recruitment agencies show up in ChatGPT recommendations?",
+            "2",
+            "65"
+          ]
+        }
+      ],
+      "numeric": true,
+      "caption": "Brand mentions and source appearances for each of the ten questions, out of 150 answers each"
+    },
+    {
+      "_type": "block",
+      "_key": "k034",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k031",
+          "href": "/blog/best-ai-visibility-tracking-tools"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k030",
+          "text": "Two of those questions differ by a few words: one says “AI search agency” and the other says “AEO agency”. They produced different results on three of the five platforms. We look at that pair in more detail in our ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k032",
+          "text": "comparison of AI visibility tracking tools",
+          "marks": [
+            "k031"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k033",
+          "text": ".",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k036",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k035",
+          "text": "How did we count the results?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "table",
+      "_key": "k038",
+      "header": [
+        "Element",
+        "What we did"
+      ],
+      "rows": [
+        {
+          "_type": "row",
+          "_key": "k039",
+          "cells": [
+            "Period",
+            "17 November to 16 December 2026: 30 complete days."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k03a",
+          "cells": [
+            "Market",
+            "United Kingdom."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k03b",
+          "cells": [
+            "Platforms",
+            "ChatGPT, Perplexity, Gemini, Google AI Overviews and Microsoft Copilot."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k03c",
+          "cells": [
+            "Questions",
+            "Ten, written by us. None included the DomiSearch name."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k03d",
+          "cells": [
+            "Sample",
+            "One recorded answer for each combination of question, platform and date: 1,500 distinct combinations."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k03e",
+          "cells": [
+            "Tracking tool",
+            "Searchable."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k03f",
+          "cells": [
+            "“Named DomiSearch”",
+            "Searchable’s brand mention field for the answer."
+          ]
+        },
+        {
+          "_type": "row",
+          "_key": "k03g",
+          "cells": [
+            "“Used our site”",
+            "At least one domisearch.com address in the answer’s recorded sources."
+          ]
+        }
+      ],
+      "layout": "stacked",
+      "caption": "The sample and definitions used in the study"
+    },
+    {
+      "_type": "block",
+      "_key": "k03i",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03h",
+          "text": "We grouped versions of the same page by removing tracking parameters, page fragments, the www prefix and trailing slashes. We counted a page once per answer, even if it appeared under several versions of its address.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k03k",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03j",
+          "text": "What the study can’t tell you",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k03m",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03l",
+          "text": "We chose the questions ourselves and we publish the pages being evaluated. Our comparison article includes our own business. Treat this as a study of one agency’s website, published by that agency.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k03o",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03n",
+          "text": "The findings describe how often our pages surfaced in these checks. They can’t tell us:",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k03q",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03p",
+          "text": "how many recruiters asked these questions;",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k03s",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03r",
+          "text": "whether a particular format caused a page to appear;",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k03u",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03t",
+          "text": "whether an answer that named us also recommended us;",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k03w",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03v",
+          "text": "how many enquiries followed.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "k03y",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03x",
+          "text": "The results cover ten questions in one market over one month. A different set of questions, another country or a later period could look different.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k040",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k03z",
+          "text": "What would we change as a result?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k048",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k042",
+          "href": "/case-studies/international-recruitment-firm"
+        },
+        {
+          "_type": "link",
+          "_key": "k045",
+          "href": "/blog/why-chatgpt-recommends-competitors"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k041",
+          "text": "We started with the comparison article. A recruitment buyer reading only that page should be able to judge the evidence for each agency, including ours. So the DomiSearch entry now leads with our recruitment result and links directly to the ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k043",
+          "text": "recruitment case study",
+          "marks": [
+            "k042"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k044",
+          "text": ". We describe what prompted that edit in ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k046",
+          "text": "why ChatGPT recommends competitors",
+          "marks": [
+            "k045"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k047",
+          "text": ".",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k04d",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k04a",
+          "href": "/blog/ai-search-recruitment-referrals"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k049",
+          "text": "We’ll keep the practical guide focused on helping a recruiter solve the problem. And we’ve given owners deciding whether to invest a better way to assess what an extra assignment would be worth to them, in our guide to ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k04b",
+          "text": "whether AI search is worth it for referral-led agencies",
+          "marks": [
+            "k04a"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k04c",
+          "text": ".",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k04f",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k04e",
+          "text": "What should a recruitment agency owner take from this?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k04h",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k04g",
+          "text": "These are the habits we’d carry into any agency’s own tracking. They follow from how the counting worked, so they apply whatever your results turn out to be.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "steps",
+      "_key": "k04i",
+      "items": [
+        {
+          "_type": "step",
+          "_key": "k04ii0",
+          "title": "Group your questions by the decision behind them",
+          "text": "An employer choosing a recruiter, an employer deciding whether to use one at all and an employer wanting to fix a problem are asking for different things. In our sample each decision surfaced a different page."
+        },
+        {
+          "_type": "step",
+          "_key": "k04ii1",
+          "title": "Count mentions and source appearances separately",
+          "text": "They measure different events. Almost half the answers that used our site never showed the reader our name."
+        },
+        {
+          "_type": "step",
+          "_key": "k04ii2",
+          "title": "Read each platform on its own",
+          "text": "One question was answered with our name 30 times out of 30 on one platform and three times on another. An average across platforms would have hidden both facts."
+        },
+        {
+          "_type": "step",
+          "_key": "k04ii3",
+          "title": "Find out which page is doing the work",
+          "text": "Then make sure that page stands on its own. If a buyer only ever sees your comparison article or your guide, it has to carry your evidence."
+        },
+        {
+          "_type": "step",
+          "_key": "k04ii4",
+          "title": "Don’t add overlapping pages together",
+          "text": "Two pages can appear in the same answer. Count distinct answers before you report a total."
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "k04q",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "k04k",
+          "href": "/methodology"
+        },
+        {
+          "_type": "link",
+          "_key": "k04n",
+          "href": "/visibility-audit"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "k04j",
+          "text": "If you want to run the same exercise, start with a handful of questions your sales team hears every week. Our ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k04l",
+          "text": "research methodology",
+          "marks": [
+            "k04k"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k04m",
+          "text": " explains how we turn the answers into a list of website changes, and the ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "k04o",
+          "text": "AI search visibility audit",
+          "marks": [
+            "k04n"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "k04p",
+          "text": " page shows what that looks like for a single buyer question.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "callout",
+      "_key": "k04r",
+      "tone": "note",
+      "text": [
+        {
+          "_type": "block",
+          "_key": "k04rc0",
+          "style": "normal",
+          "markDefs": [],
+          "children": [
+            {
+              "_type": "span",
+              "_key": "k000",
+              "text": "Citing this research.",
+              "marks": [
+                "strong"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k001",
+              "text": " You’re welcome to quote these figures with attribution to DomiSearch and a link to this page. Suggested reference: DomiSearch (2026), ",
+              "marks": []
+            },
+            {
+              "_type": "span",
+              "_key": "k002",
+              "text": "Which pages do AI tools use when recruiters choose an AEO agency?",
+              "marks": [
+                "em"
+              ]
+            },
+            {
+              "_type": "span",
+              "_key": "k003",
+              "text": " 1,500 AI answers to ten UK questions on five platforms, 17 November to 16 December 2026.",
+              "marks": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "_type": "cta",
+      "_key": "k04s",
+      "eyebrow": "Run this for your own market",
+      "heading": "Find out which of your pages AI tools are already using.",
+      "text": "On a free 30-minute call we’ll take one question your buyers ask, check which firms are named and open the sources behind the answer. If there’s a fit, we can take you through a deeper audit and a proposed 90-day plan.",
+      "primaryLabel": "Book a free discovery call",
+      "primaryHref": "https://calendly.com/domisearch/discovery-call",
+      "secondaryLabel": "See what the audit covers",
+      "secondaryHref": "/visibility-audit"
+    }
+  ],
+  "author": {
+    "_type": "reference",
+    "_ref": "author-ben-martland"
+  },
+  "category": {
+    "_type": "reference",
+    "_ref": "category-aeo"
+  },
+  "tags": [
+    "Research",
+    "Recruitment",
+    "AI Search",
+    "AEO",
+    "Measurement"
+  ],
+  "publishedAt": "2026-12-17T09:40:00.000Z",
+  "featured": true,
+  "pillarStatus": "cluster",
+  "pillarTopic": "AI search for recruitment firms",
+  "pillarPage": "/blog/aeo-for-recruitment-agencies",
+  "faqs": [
+    {
+      "_type": "faq",
+      "_key": "f0",
+      "question": "What did the study measure?",
+      "answer": "It measured how often DomiSearch was named, and how often a DomiSearch page appeared in the recorded sources, across 1,500 AI answers. We asked ten UK questions a recruitment firm might ask about AI search every day for 30 days, from 17 November to 16 December 2026, on ChatGPT, Perplexity, Gemini, Google AI Overviews and Microsoft Copilot."
+    },
+    {
+      "_type": "faq",
+      "_key": "f1",
+      "question": "Does this prove that comparison articles outperform service pages?",
+      "answer": "No. The comparison appeared more often for this set of supplier questions. Other factors, including the wording, existing coverage and how the pages were linked, could have affected the results."
+    },
+    {
+      "_type": "faq",
+      "_key": "f2",
+      "question": "Is a mention the same as a recommendation?",
+      "answer": "No. A mention means the answer named us. To decide whether it recommended us, you need to read what it said about our suitability and which firm it suggested contacting first."
+    },
+    {
+      "_type": "faq",
+      "_key": "f3",
+      "question": "Does appearing as a source mean the page was linked in the answer?",
+      "answer": "No. A page in the recorded source list may never appear as a link in the answer the reader sees. In this study 249 answers used a DomiSearch page as a source without naming DomiSearch at all."
+    },
+    {
+      "_type": "faq",
+      "_key": "f4",
+      "question": "Why include questions where an answer might never name a supplier?",
+      "answer": "An agency owner may research whether a service is worthwhile before asking who offers it. We wanted to know which of our pages could contribute to that earlier research."
+    },
+    {
+      "_type": "faq",
+      "_key": "f5",
+      "question": "Are these 1,500 different buyers?",
+      "answer": "No. We repeated ten questions across five platforms for 30 days. Those repeated observations help us see how results vary over time. They say nothing about how many people asked those questions."
+    },
+    {
+      "_type": "faq",
+      "_key": "f6",
+      "question": "Can a recruitment firm repeat the study for its own market?",
+      "answer": "Yes. Replace the questions with the ones employers ask when choosing a recruitment partner for a specific discipline or region. Record candidate questions separately so jobseeker interest doesn’t obscure the results for employer enquiries."
+    },
+    {
+      "_type": "faq",
+      "_key": "f7",
+      "question": "Can I quote these figures?",
+      "answer": "Yes, with attribution to DomiSearch and a link to this page. Please keep the scope with the number: the figures describe ten UK questions on five platforms between 17 November and 16 December 2026, and they count appearances of our own pages."
+    }
+  ],
+  "seo": {
+    "metaTitle": "Which Pages Do AI Tools Use? A Study of 1,500 Answers",
+    "metaDescription": "We tracked ten UK questions across five AI platforms for 30 days. See which pages appeared when recruiters compared agencies and researched AEO.",
+    "ogTitle": "We analysed 1,500 AI answers to recruitment questions. Here’s which pages they used.",
+    "ogDescription": "Ten UK questions, five AI platforms, 30 days. 315 answers named us, 552 used our pages and 249 used our site without naming us.",
+    "noIndex": false
+  }
+}
