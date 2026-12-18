@@ -207,35 +207,6 @@ const REVERSE = [
   },
 ];
 
-const OPTIONS = [
-  {
-    name: "A self-service scan",
-    learn: "Whether a tool can read a page and which issues it flags. Coverage varies by tool.",
-    next: "Your team checks the findings against real buyer questions.",
-  },
-  {
-    name: "A free discovery call",
-    learn: "How your business appears in an example answer and whether deeper investigation would help.",
-    next: "We agree whether there’s a useful piece of work to scope.",
-    start: true,
-  },
-  {
-    name: "A managed programme",
-    learn: "Where patterns recur, which pages need work and what changes after publication.",
-    next: "We agree responsibilities for research, implementation, approvals and reporting.",
-  },
-];
-
-// The six areas of the programme, named as on /services/aeo.
-const PROGRAMME = [
-  "AI visibility and competitor baseline",
-  "Buyer-question and cited-source research",
-  "Technical foundations and structured data",
-  "Service-page improvements",
-  "Content that answers buyer questions",
-  "Daily tracking, change reviews and monthly reporting",
-];
-
 const faqs = [
   {
     question: "Can you check my business if I don’t know what to ask?",
@@ -647,63 +618,6 @@ export default function VisibilityAuditPage() {
                 <ResultCaseStudyCard key={r.slug} result={r} look="home" />
               ))}
             </div>
-          </div>
-        </section>
-
-        {/* ===== Scan, call or programme ===== */}
-        <section className="ds-section ds-wrap ds-audit-options" aria-labelledby="audit-options">
-          <div className="ds-audit-scope-head">
-            <span className="ds-eyebrow">Choosing the right depth</span>
-            <h2 id="audit-options">Do you need an audit, a scan or ongoing support?</h2>
-          </div>
-          <div className="ds-audit-options-wrap">
-            <table className="ds-audit-options-table">
-              <thead>
-                <tr>
-                  <th scope="col">Option</th>
-                  <th scope="col">What you can learn</th>
-                  <th scope="col">Who takes the next step?</th>
-                </tr>
-              </thead>
-              <tbody>
-                {OPTIONS.map((o) => (
-                  <tr key={o.name} data-start={o.start ? "true" : undefined}>
-                    <th scope="row">
-                      {o.name}
-                      {o.start ? <span className="ds-audit-start">Start here</span> : null}
-                    </th>
-                    <td data-label="What you can learn">{o.learn}</td>
-                    <td data-label="Who takes the next step?">{o.next}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-
-          <div className="ds-audit-wider">
-            <div>
-              <h3>What a wider engagement includes</h3>
-              <p>
-                The <Link href="/services/aeo">DomiSearch AI search programme</Link> starts with a
-                90-day period. It gives us time to establish a baseline, make changes and review
-                repeated answers. You may already have the people and the information to fix an
-                obvious gap yourself. If so, we’ll tell you.
-              </p>
-              <a className="ds-text-link" href="/services/aeo">
-                See the full programme{" "}
-                <span className="ds-icon" aria-hidden="true">
-                  <ArrowRight />
-                </span>
-              </a>
-            </div>
-            <ol>
-              {PROGRAMME.map((p, i) => (
-                <li key={p}>
-                  <span aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
-                  {p}
-                </li>
-              ))}
-            </ol>
           </div>
         </section>
 
